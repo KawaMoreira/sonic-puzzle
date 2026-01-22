@@ -1,0 +1,21 @@
+I couldn't retrieve the .swf file of this game from the Wayback Machine (CORS error, "invalid SWF file", "undefined", etc., the file is likely corrupted or non-existent).
+Here are the links though:
+https://web.archive.org/web/20090603003459/http://www.4kids.tv/games/play/25
+https://web.archive.org/web/20111207052505/http://www.4kids.tv/games/play/sonic-x-colorblast
+
+UPDATE!
+Found it at: https://web.archive.org/web/20071110062934/http://www.4kids.tv//swf/games/colorblast.swf
+
+Now, I consider the game partially found, since you can load the swf file on Flash Player and see the game's interface, but... it doesn't seem to be working as intended (for one, a Sonic design should appear on the coloring book-styled interface). Still, it's something HUGE, since I've found literally NO OTHER INFO ABOUT THIS GAME ONLINE!!!
+
+Apparently, from what I understand, "colorblast.swf" is a file that used to run all of the "Colorblast" games at that time, but needed the files "colorBlast_sonic.xml" and an image file(?) to work properly, as they were missing from the .swf file itself.
+
+__//__
+The following line of code (found at the source code of the page <view-source:https://web.archive.org/web/20071221070829/http://www.4kids.tv/games/play/25>) appears to be the parameters for the game loading:
+
+<script type="text/javascript">var so = new SWFObject("https://web.archive.org/web/20071221070829/http://www.4kids.tv/swf/games/colorblast.swf","colorblast","680","444","7","#FFFFFF","high","","/errors/getflash");so.addVariable("xmlFile","colorBlast_sonic.xml");so.addVariable("xmlPath","/swf/games/colorblasts/xml/");so.addParam("menu","false");so.write("gamealternate");</script> 
+
+___//__
+(outdated info)
+UPDATE AGAIN!
+Looking even deeper on the archived 4kids wesite (this time, a few months older than the last one)(https://web.archive.org/web/20070616090933/http://www.4kids.tv/fun/colorblast), I found a Sonic X-themed Colorblast game (https://web.archive.org/web/20070630042035/http://4kids.tv/fun/colorblast/sonicx.php), though I'm not too sure it's the same game. It is, at the very least, a different version of "Sonic X Colorblast", so I'm separating that "original" version from this "updated" one here
