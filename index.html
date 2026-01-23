@@ -1,0 +1,1001 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sonic Flash Games Archive</title>
+    <style>
+        :root {
+            --primary: #0066cc;
+            --secondary: #00ccff;
+            --accent: #ff6600;
+            --dark: #1a1a2e;
+            --darker: #16213e;
+            --light: #f0f8ff;
+            --success: #00cc00;
+            --warning: #ff9900;
+            --info: #0099ff;
+            --danger: #cc0000;
+        }
+        
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        
+        body {
+            background: linear-gradient(135deg, var(--dark) 0%, var(--darker) 100%);
+            color: var(--light);
+            min-height: 100vh;
+            padding: 20px;
+            line-height: 1.6;
+        }
+        
+        .container {
+            max-width: 1400px;
+            margin: 0 auto;
+        }
+        
+        /* Header */
+        .header {
+            text-align: center;
+            margin-bottom: 30px;
+            padding: 30px;
+            background: rgba(0, 102, 204, 0.2);
+            border-radius: 20px;
+            border: 3px solid var(--primary);
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .header::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 5px;
+            background: linear-gradient(90deg, var(--accent), var(--secondary), var(--accent));
+        }
+        
+        .main-title {
+            font-size: 3em;
+            margin-bottom: 10px;
+            color: var(--secondary);
+            text-shadow: 0 0 15px rgba(0, 204, 255, 0.5);
+        }
+        
+        .subtitle {
+            font-size: 1.2em;
+            color: #ccc;
+            max-width: 800px;
+            margin: 0 auto 20px;
+        }
+        
+        /* Filters */
+        .filters {
+            background: rgba(255, 255, 255, 0.05);
+            border-radius: 15px;
+            padding: 20px;
+            margin-bottom: 30px;
+            display: flex;
+            flex-wrap: wrap;
+            gap: 20px;
+            justify-content: center;
+            border: 2px solid rgba(255, 255, 255, 0.1);
+        }
+        
+        .filter-group {
+            display: flex;
+            flex-direction: column;
+            min-width: 200px;
+        }
+        
+        .filter-label {
+            margin-bottom: 8px;
+            color: var(--secondary);
+            font-weight: bold;
+        }
+        
+        select {
+            padding: 10px 15px;
+            border-radius: 8px;
+            border: 2px solid var(--primary);
+            background: rgba(0, 0, 0, 0.5);
+            color: white;
+            font-size: 1em;
+            cursor: pointer;
+            transition: all 0.3s;
+        }
+        
+        select:hover, select:focus {
+            border-color: var(--secondary);
+            outline: none;
+            box-shadow: 0 0 10px rgba(0, 204, 255, 0.3);
+        }
+        
+        option {
+            background: var(--darker);
+            color: white;
+        }
+        
+        /* Game Grid */
+        .games-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+            gap: 20px;
+            margin-bottom: 40px;
+        }
+        
+        .game-card {
+            background: rgba(255, 255, 255, 0.05);
+            border-radius: 15px;
+            padding: 20px;
+            transition: all 0.3s;
+            border: 2px solid transparent;
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .game-card:hover {
+            transform: translateY(-5px);
+            border-color: var(--primary);
+            box-shadow: 0 10px 20px rgba(0, 0, 0, 0.3);
+        }
+        
+        .game-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 4px;
+            background: var(--primary);
+        }
+        
+        .game-year {
+            display: inline-block;
+            background: var(--accent);
+            color: white;
+            padding: 5px 12px;
+            border-radius: 15px;
+            font-size: 0.9em;
+            font-weight: bold;
+            margin-bottom: 10px;
+        }
+        
+        .game-title {
+            font-size: 1.4em;
+            margin-bottom: 10px;
+            color: var(--secondary);
+        }
+        
+        .game-status {
+            display: inline-block;
+            padding: 3px 10px;
+            border-radius: 12px;
+            font-size: 0.8em;
+            font-weight: bold;
+            margin-bottom: 15px;
+        }
+        
+        .status-working { background: var(--success); color: #003300; }
+        .status-partial { background: var(--warning); color: #663300; }
+        .status-restored { background: var(--info); color: #003366; }
+        
+        .game-category {
+            font-size: 0.9em;
+            color: #aaa;
+            margin-bottom: 15px;
+            padding-bottom: 10px;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+        }
+        
+        .game-files {
+            font-size: 0.85em;
+            color: #ccc;
+            margin-bottom: 15px;
+            font-style: italic;
+        }
+        
+        .game-link {
+            display: inline-block;
+            background: var(--primary);
+            color: white;
+            padding: 8px 20px;
+            border-radius: 8px;
+            text-decoration: none;
+            font-weight: bold;
+            transition: background 0.3s;
+            width: 100%;
+            text-align: center;
+        }
+        
+        .game-link:hover {
+            background: var(--secondary);
+            color: var(--dark);
+        }
+        
+        /* Lost Media Section */
+        .lost-section {
+            background: rgba(204, 0, 0, 0.1);
+            border-radius: 15px;
+            padding: 25px;
+            margin-top: 40px;
+            border: 2px solid var(--danger);
+        }
+        
+        .lost-title {
+            color: #ff9999;
+            font-size: 1.8em;
+            margin-bottom: 20px;
+            text-align: center;
+        }
+        
+        .lost-list {
+            list-style-type: none;
+            columns: 2;
+            gap: 20px;
+        }
+        
+        .lost-item {
+            padding: 10px;
+            margin-bottom: 10px;
+            background: rgba(255, 255, 255, 0.05);
+            border-radius: 8px;
+            border-left: 4px solid var(--danger);
+        }
+        
+        .lost-year {
+            color: #ff9999;
+            font-weight: bold;
+        }
+        
+        .lost-name {
+            color: #ffcccc;
+        }
+        
+        /* Footer */
+        .footer {
+            text-align: center;
+            margin-top: 50px;
+            padding: 20px;
+            color: #888;
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+        }
+        
+        .total-count {
+            background: rgba(0, 102, 204, 0.2);
+            padding: 10px 20px;
+            border-radius: 10px;
+            display: inline-block;
+            margin-bottom: 20px;
+            font-weight: bold;
+            color: var(--secondary);
+        }
+        
+        /* Empty State */
+        .empty-state {
+            grid-column: 1 / -1;
+            text-align: center;
+            padding: 50px;
+            color: #888;
+            font-size: 1.2em;
+        }
+        
+        /* Responsive */
+        @media (max-width: 768px) {
+            .main-title { font-size: 2em; }
+            .games-grid { grid-template-columns: 1fr; }
+            .lost-list { columns: 1; }
+            .filters { flex-direction: column; }
+            .filter-group { width: 100%; }
+        }
+        
+        @media (min-width: 769px) and (max-width: 1024px) {
+            .games-grid { grid-template-columns: repeat(2, 1fr); }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <!-- Header -->
+        <header class="header">
+            <h1 class="main-title">Sonic Flash Games Archive</h1>
+            <p class="subtitle">Preserving classic Sonic the Hedgehog Flash games from the early 2000s. All games run directly in your browser using the Ruffle emulator.</p>
+            <div class="total-count" id="totalCount">Loading games...</div>
+        </header>
+        
+        <!-- Filters -->
+        <div class="filters">
+            <div class="filter-group">
+                <label class="filter-label">Sort By:</label>
+                <select id="sortSelect">
+                    <option value="year">Release Year (Oldest First)</option>
+                    <option value="year-desc">Release Year (Newest First)</option>
+                    <option value="name">Game Name (A-Z)</option>
+                </select>
+            </div>
+            
+            <div class="filter-group">
+                <label class="filter-label">Filter by Status:</label>
+                <select id="statusSelect">
+                    <option value="all">All Games</option>
+                    <option value="working">Working ✓</option>
+                    <option value="partial">Partially Working ⚠</option>
+                    <option value="restored">Restored 🔄</option>
+                </select>
+            </div>
+            
+            <div class="filter-group">
+                <label class="filter-label">Filter by Category:</label>
+                <select id="categorySelect">
+                    <option value="all">All Categories</option>
+                    <option value="4kids">4Kids Games</option>
+                    <option value="promotional">Promotional</option>
+                    <option value="others">Others</option>
+                    <option value="channelpuzzle">Channel Puzzle</option>
+                    <option value="chronicles">Chronicles</option>
+                    <option value="minitoy">Minitoy</option>
+                </select>
+            </div>
+            
+            <div class="filter-group">
+                <label class="filter-label">Search:</label>
+                <input type="text" id="searchInput" placeholder="Type game name..." style="padding: 10px 15px; border-radius: 8px; border: 2px solid var(--primary); background: rgba(0,0,0,0.5); color: white; width: 100%;">
+            </div>
+        </div>
+        
+        <!-- Games Grid -->
+        <div class="games-grid" id="gamesGrid">
+            <!-- Games will be inserted here by JavaScript -->
+        </div>
+        
+        <!-- Lost Media Section -->
+        <div class="lost-section">
+            <h2 class="lost-title">Lost Media - Not Found</h2>
+            <ul class="lost-list" id="lostList">
+                <!-- Lost media will be inserted here -->
+            </ul>
+        </div>
+        
+        <!-- Footer -->
+        <footer class="footer">
+            <p>Sonic Flash Games Archive - Preserving gaming history one Flash game at a time</p>
+            <p>Total preserved games: <span id="preservedCount">0</span> | Lost games: <span id="lostCount">0</span></p>
+            <p style="margin-top: 10px; font-size: 0.9em;">All games are played using the Ruffle Flash emulator. No Flash Player required.</p>
+        </footer>
+    </div>
+
+    <script>
+        // Game Data from info.txt
+        const games = [
+            // 2002
+            {
+                year: 2002,
+                name: "Minitoy",
+                filename: "2002-minitoy.html",
+                status: "working",
+                category: "minitoy",
+                path: "/working/minitoy/",
+                files: "05fortunes.swf, mt01_chao.swf, mt02_eggman.swf, mt03_humar.swf, mt04_clock.swf, pzl.swf, pzl2.swf",
+                displayName: "Minitoy"
+            },
+            
+            // 2003
+            {
+                year: 2003,
+                name: "Shuffle - Sonic",
+                filename: "2003-shuffle.html",
+                status: "working",
+                category: "4kids",
+                path: "/working/4Kids/",
+                files: "shuffle_sonic1.swf",
+                displayName: "Shuffle - Sonic"
+            },
+            {
+                year: 2003,
+                name: "Sonic Heroes Competition",
+                filename: "2003-heroes-competition.html",
+                status: "working",
+                category: "others",
+                path: "/working/Others/",
+                files: "sonic-heroes-competition.swf",
+                displayName: "Sonic Heroes Competition"
+            },
+            
+            // 2004
+            {
+                year: 2004,
+                name: "Colorblast - Sonic X",
+                filename: "2004-colorblast.html",
+                status: "working",
+                category: "4kids",
+                path: "/working/4Kids/",
+                files: "sonicx.swf",
+                displayName: "Colorblast - Sonic X"
+            },
+            {
+                year: 2004,
+                name: "SEGA Superstars Webgame",
+                filename: "2004-sonic-webgame.html",
+                status: "working",
+                category: "promotional",
+                path: "/working/Promotional/SegaSuperstars/",
+                files: "sst_loader.swf",
+                displayName: "SEGA Superstars Webgame"
+            },
+            {
+                year: 2004,
+                name: "Sonic Heroes Puzzle",
+                filename: "2004-Heroes_Puzzle.html",
+                status: "working",
+                category: "promotional",
+                path: "/working/Promotional/HeroesPuzzle/Sonic Heroes Puzzle/",
+                files: "pjinns_sonic_heroes.swf",
+                displayName: "Sonic Heroes Puzzle"
+            },
+            {
+                year: 2004,
+                name: "Sonic Mega Collection Plus Mini",
+                filename: "2004-Mega-Collec-Plus-Mini.html",
+                status: "working",
+                category: "others",
+                path: "/working/CollectionMini/",
+                files: "pjinns_sonic_loader.swf",
+                displayName: "Sonic Mega Collection Plus Mini"
+            },
+            {
+                year: 2004,
+                name: "Sonic X Snake",
+                filename: "2004-xsnake.html",
+                status: "working",
+                category: "4kids",
+                path: "/working/4Kids/",
+                files: "Sonic_X_Snake.swf",
+                displayName: "Sonic X Snake"
+            },
+            {
+                year: 2004,
+                name: "Sonic X Carrera Supersónica",
+                filename: "2004-carrera.html",
+                status: "partial",
+                category: "4kids",
+                path: "/partially-working/(2004) Sonic X Carrera Supersónica/",
+                files: "carrera.swf",
+                displayName: "Sonic X Carrera Supersónica [PARTIALLY WORKING]"
+            },
+            {
+                year: 2004,
+                name: "Sonic X Carreira Supersônica",
+                filename: "2004-carreira.html",
+                status: "partial",
+                category: "4kids",
+                path: "/partially-working/(2004) Sonic X Carreira Supersônica/",
+                files: "carreira.swf",
+                displayName: "Sonic X Carreira Supersônica [PARTIALLY WORKING]"
+            },
+            {
+                year: 2004,
+                name: "Sonic Mision Caos",
+                filename: "2004-misioncaos.html",
+                status: "working",
+                category: "promotional",
+                path: "/working/Promotional/HeroesPuzzle/Sonic Mision Caos/Spanish/",
+                files: "Sonic Mision Caos.swf",
+                displayName: "Sonic Mision Caos"
+            },
+            {
+                year: 2004,
+                name: "Sonic Missão Caos",
+                filename: "2004-missaocaos.html",
+                status: "working",
+                category: "promotional",
+                path: "/working/Promotional/HeroesPuzzle/Sonic Mision Caos/Portuguese/",
+                files: "Sonic_Heroes.swf",
+                displayName: "Sonic Missão Caos"
+            },
+            
+            // 2005
+            {
+                year: 2005,
+                name: "Shadow the Hedgehog Flash",
+                filename: "2005-shadow.html",
+                status: "working",
+                category: "promotional",
+                path: "/working/Promotional/",
+                files: "Loader.swf",
+                displayName: "Shadow the Hedgehog Flash"
+            },
+            {
+                year: 2005,
+                name: "Shadow Xs (Version 1)",
+                filename: "2005-shadowxs1.html",
+                status: "working",
+                category: "4kids",
+                path: "/working/4Kids/",
+                files: "shadow-xs.swf",
+                displayName: "Shadow Xs"
+            },
+            {
+                year: 2005,
+                name: "Shadow Xs (Version 2)",
+                filename: "2005-shadowxs2.html",
+                status: "working",
+                category: "4kids",
+                path: "/working/4Kids/",
+                files: "shadowxs-cheat.swf",
+                displayName: "Shadow Xs - Cheat Version"
+            },
+            {
+                year: 2005,
+                name: "Sonic Slider Puzzle",
+                filename: "2005-slider.html",
+                status: "working",
+                category: "4kids",
+                path: "/working/4Kids/",
+                files: "sonicpuzzle1.swf",
+                displayName: "Sonic Slider Puzzle"
+            },
+            {
+                year: 2005,
+                name: "Sonic Speedway",
+                filename: "2005-speedway.html",
+                status: "working",
+                category: "4kids",
+                path: "/working/4Kids/",
+                files: "Sonic Speedway.swf",
+                displayName: "Sonic Speedway"
+            },
+            {
+                year: 2005,
+                name: "Sonic the Broad Jump",
+                filename: "2005-broadjump.html",
+                status: "working",
+                category: "others",
+                path: "/working/Others/",
+                files: "broad-jump.swf",
+                displayName: "Sonic the Broad Jump"
+            },
+            {
+                year: 2005,
+                name: "Sonic X Bowling Flash",
+                filename: "2005-bowling.html",
+                status: "working",
+                category: "4kids",
+                path: "/working/4Kids/",
+                files: "sonic-bowling-1779.swf",
+                displayName: "Sonic X Bowling Flash"
+            },
+            {
+                year: 2005,
+                name: "Sonic Xs (Version 1)",
+                filename: "2005-sonicxs1.html",
+                status: "working",
+                category: "4kids",
+                path: "/working/4Kids/",
+                files: "sonicrings.swf",
+                displayName: "Sonic Xs - Rings Version"
+            },
+            {
+                year: 2005,
+                name: "Sonic Xs (Version 2)",
+                filename: "2005-sonicxs2.html",
+                status: "working",
+                category: "4kids",
+                path: "/working/4Kids/",
+                files: "Sonic_Xs.swf",
+                displayName: "Sonic Xs"
+            },
+            {
+                year: 2005,
+                name: "Sonic Xs (Version 3)",
+                filename: "2005-sonicxs3.html",
+                status: "working",
+                category: "4kids",
+                path: "/working/4Kids/",
+                files: "Sonic_Xs-Cheats.swf",
+                displayName: "Sonic Xs - Cheats Version"
+            },
+            
+            // 2006
+            {
+                year: 2006,
+                name: "Sonic Rivals Dash",
+                filename: "2006-rivals-dash.html",
+                status: "working",
+                category: "promotional",
+                path: "/working/Promotional/RivalsDash/",
+                files: "pjinns_sonic_rivals.swf",
+                displayName: "Sonic Rivals Dash"
+            },
+            {
+                year: 2006,
+                name: "Sonic the Hedgehog CHAOS CRUSH!",
+                filename: "2006-chaos-crush.html",
+                status: "working",
+                category: "promotional",
+                path: "/working/Promotional/ChaosCrush/",
+                files: "Sonic.swf",
+                displayName: "Sonic CHAOS CRUSH!"
+            },
+            {
+                year: 2006,
+                name: "Sonic Rider Selector",
+                filename: "2006-rider-selector.html",
+                status: "partial",
+                category: "others",
+                path: "/partially-working/(2006) Sonic Rider Selector/",
+                files: "riderselector.swf",
+                displayName: "Sonic Rider Selector [PARTIALLY WORKING]"
+            },
+            
+            // 2007
+            {
+                year: 2007,
+                name: "Sonic Maze Craze Flash",
+                filename: "2007-maze-craze.html",
+                status: "working",
+                category: "others",
+                path: "/working/MazeCraze/",
+                files: "ssrminigame.swf",
+                displayName: "Sonic Maze Craze Flash"
+            },
+            {
+                year: 2007,
+                name: "Sonic Rush Adventure Flash",
+                filename: "2007-rushadventure.html",
+                status: "working",
+                category: "others",
+                path: "/working/RushAdventure/",
+                files: "sraflash.swf",
+                displayName: "Sonic Rush Adventure Flash"
+            },
+            {
+                year: 2007,
+                name: "Sonic X Colorblast",
+                filename: "2007-sonic-x-colorblast.html",
+                status: "partial",
+                category: "4kids",
+                path: "/partially-working/(2007) Sonic X Colorblast/",
+                files: "colorblast.swf",
+                displayName: "Sonic X Colorblast [PARTIALLY WORKING]"
+            },
+            {
+                year: 2007,
+                name: "Sonic X Shuffle 1",
+                filename: "2007-shuffle.html",
+                status: "restored",
+                category: "4kids",
+                path: "/working/4Kids/Sonic X Shuffle/",
+                files: "shufflepuzzle.swf",
+                displayName: "Sonic X Shuffle 1 [RESTORED]"
+            },
+            {
+                year: 2007,
+                name: "Sonic X Shuffle 2",
+                filename: "2007-shuffle2.html",
+                status: "restored",
+                category: "4kids",
+                path: "/working/4Kids/Sonic X Shuffle 2/",
+                files: "shufflepuzzle.swf",
+                displayName: "Sonic X Shuffle 2 [RESTORED]"
+            },
+            {
+                year: 2007,
+                name: "Sonic X Shuffle 3",
+                filename: "2007-shuffle3.html",
+                status: "restored",
+                category: "4kids",
+                path: "/working/4Kids/Sonic X Shuffle 3/",
+                files: "shufflepuzzle.swf",
+                displayName: "Sonic X Shuffle 3 [RESTORED]"
+            },
+            {
+                year: 2007,
+                name: "Sonic X Shuffle 4",
+                filename: "2007-shuffle4.html",
+                status: "restored",
+                category: "4kids",
+                path: "/working/4Kids/Sonic X Shuffle 4/",
+                files: "shufflepuzzle.swf",
+                displayName: "Sonic X Shuffle 4 [RESTORED]"
+            },
+            {
+                year: 2007,
+                name: "Sonic X Shuffle 5 (Model 1)",
+                filename: "2007-shuffle5-1.html",
+                status: "restored",
+                category: "4kids",
+                path: "/working/4Kids/Sonic X Shuffle 5/model 1/",
+                files: "shufflepuzzle.swf",
+                displayName: "Sonic X Shuffle 5 - Model 1 [RESTORED]"
+            },
+            {
+                year: 2007,
+                name: "Sonic X Shuffle 5 (Model 2)",
+                filename: "2007-shuffle5-2.html",
+                status: "restored",
+                category: "4kids",
+                path: "/working/4Kids/Sonic X Shuffle 5/model 2/",
+                files: "shufflepuzzle.swf",
+                displayName: "Sonic X Shuffle 5 - Model 2 [RESTORED]"
+            },
+            
+            // 2008
+            {
+                year: 2008,
+                name: "Sonic X Shuffle 6",
+                filename: "2008-shuffle6.html",
+                status: "restored",
+                category: "4kids",
+                path: "/working/4Kids/Sonic X Shuffle 6/",
+                files: "shufflepuzzle.swf",
+                displayName: "Sonic X Shuffle 6 [RESTORED]"
+            },
+            {
+                year: 2008,
+                name: "Sonic Chronicles The Dark Brotherhood Microsite",
+                filename: "2008-chronicles.html",
+                status: "working",
+                category: "chronicles",
+                path: "/working/Chronicles/",
+                files: "chronicles.swf",
+                displayName: "Sonic Chronicles Microsite"
+            },
+            {
+                year: 2008,
+                name: "Sonic X Emerald Grab",
+                filename: "2008-jewelgrab.html",
+                status: "working",
+                category: "4kids",
+                path: "/working/4Kids/",
+                files: "jewelgrab.swf",
+                displayName: "Sonic X Emerald Grab"
+            },
+            {
+                year: 2008,
+                name: "Sonic X Ring Thing Flash",
+                filename: "2008-ringthing.html",
+                status: "working",
+                category: "4kids",
+                path: "/working/4Kids/",
+                files: "sonicringthing.swf",
+                displayName: "Sonic X Ring Thing Flash"
+            },
+            {
+                year: 2008,
+                name: "Sonic X Speed Spotter",
+                filename: "2008-speedspotter.html",
+                status: "working",
+                category: "4kids",
+                path: "/working/4Kids/",
+                files: "speedspotter.swf",
+                displayName: "Sonic X Speed Spotter"
+            },
+            
+            // 2009
+            {
+                year: 2009,
+                name: "Sonic and the Black Knight - Knight in Training",
+                filename: "2009-blackknight.html",
+                status: "working",
+                category: "others",
+                path: "/working/Others/KnightTraining/",
+                files: "g1077_v21_37611.swf",
+                displayName: "Sonic and the Black Knight - Knight in Training"
+            },
+            {
+                year: 2009,
+                name: "Sonic Channel Desktop App",
+                filename: "2009-calendar.html",
+                status: "working",
+                category: "others",
+                path: "/working/Others/",
+                files: "channel_desktop_calendar_v1.1.swf",
+                displayName: "Sonic Channel Desktop App"
+            },
+            {
+                year: 2009,
+                name: "Sonic Channel Puzzle",
+                filename: "2009-channelpuzzle.html",
+                status: "working",
+                category: "channelpuzzle",
+                path: "/working/ChannelPuzzle/",
+                files: "25 puzzle files (see game page)",
+                displayName: "Sonic Channel Puzzle"
+            },
+            {
+                year: 2009,
+                name: "Sonic Snake",
+                filename: "2009-snake.html",
+                status: "working",
+                category: "others",
+                path: "/working/Others/",
+                files: "sonicsnake.swf",
+                displayName: "Sonic Snake"
+            },
+            
+            // 2010-2015
+            {
+                year: 2010,
+                name: "Sonic X Speed Spotter 2",
+                filename: "2010-speedspotter2.html",
+                status: "working",
+                category: "4kids",
+                path: "/working/4Kids/",
+                files: "speedspotter2.swf",
+                displayName: "Sonic X Speed Spotter 2"
+            },
+            {
+                year: 2011,
+                name: "Sonic X Speed Spotter 3",
+                filename: "2011-speedspotter3.html",
+                status: "working",
+                category: "4kids",
+                path: "/working/4Kids/",
+                files: "speedspotter3.swf",
+                displayName: "Sonic X Speed Spotter 3"
+            },
+            {
+                year: 2012,
+                name: "Sonic x Vapor",
+                filename: "2012-sonicxvapor.html",
+                status: "working",
+                category: "others",
+                path: "/working/Others/Sonic X Vapor/",
+                files: "sonic x vapor.swf",
+                displayName: "Sonic x Vapor"
+            },
+            {
+                year: 2015,
+                name: "Sonic Boom Link N Smash",
+                filename: "2015-linksmash.html",
+                status: "working",
+                category: "others",
+                path: "/working/Others/",
+                files: "sb_linksmash.swf",
+                displayName: "Sonic Boom Link N Smash"
+            }
+        ];
+
+        // Lost Media Data
+        const lostMedia = [
+            { year: 2007, name: "Sonic Breakout", description: "4Kids game, similar to Sonic CHAOS CRUSH!" },
+            { year: 2007, name: "Where's Sonic", description: "Contest based on Sonic Rush Adventure" },
+            { year: 2008, name: "Sonic At The Olympic Games", description: "Java Mobile version preserved" },
+            { year: 2009, name: "Sonic Putter Flash", description: "Similar to Puyo Puyo Flash" },
+            { year: 2009, name: "Sonic the Hedgehog (JP)", description: "Another version of Sonic Mega Collection Plus Mini, promoting the Sonic Café service" },
+            { year: 2009, name: "Sonic the Level Creator", description: "Lost, level builder for Sonic." },
+            { year: 2010, name: "Sonic X Jigsaw Engine", description: "Lost, may be similar to the Sonic X Shuffle games, with difficulty modes." }
+        ];
+
+        // DOM Elements
+        const gamesGrid = document.getElementById('gamesGrid');
+        const lostList = document.getElementById('lostList');
+        const totalCount = document.getElementById('totalCount');
+        const preservedCount = document.getElementById('preservedCount');
+        const lostCount = document.getElementById('lostCount');
+        const sortSelect = document.getElementById('sortSelect');
+        const statusSelect = document.getElementById('statusSelect');
+        const categorySelect = document.getElementById('categorySelect');
+        const searchInput = document.getElementById('searchInput');
+
+        // Initial render
+        renderGames(games);
+        renderLostMedia(lostMedia);
+
+        // Update counts
+        preservedCount.textContent = games.length;
+        lostCount.textContent = lostMedia.length;
+        totalCount.textContent = `Total Preserved Games: ${games.length}`;
+
+        // Filter and sort functions
+        function filterAndSortGames() {
+            const statusFilter = statusSelect.value;
+            const categoryFilter = categorySelect.value;
+            const searchTerm = searchInput.value.toLowerCase();
+            const sortMethod = sortSelect.value;
+            
+            let filteredGames = [...games];
+            
+            // Apply status filter
+            if (statusFilter !== 'all') {
+                filteredGames = filteredGames.filter(game => game.status === statusFilter);
+            }
+            
+            // Apply category filter
+            if (categoryFilter !== 'all') {
+                filteredGames = filteredGames.filter(game => game.category === categoryFilter);
+            }
+            
+            // Apply search filter
+            if (searchTerm) {
+                filteredGames = filteredGames.filter(game => 
+                    game.displayName.toLowerCase().includes(searchTerm) || 
+                    game.name.toLowerCase().includes(searchTerm)
+                );
+            }
+            
+            // Apply sorting
+            switch(sortMethod) {
+                case 'year':
+                    filteredGames.sort((a, b) => a.year - b.year);
+                    break;
+                case 'year-desc':
+                    filteredGames.sort((a, b) => b.year - a.year);
+                    break;
+                case 'name':
+                    filteredGames.sort((a, b) => a.displayName.localeCompare(b.displayName));
+                    break;
+            }
+            
+            renderGames(filteredGames);
+        }
+
+        // Render games function
+        function renderGames(gamesArray) {
+            gamesGrid.innerHTML = '';
+            
+            if (gamesArray.length === 0) {
+                gamesGrid.innerHTML = '<div class="empty-state">No games found matching your filters. Try changing your search criteria.</div>';
+                return;
+            }
+            
+            gamesArray.forEach(game => {
+                const statusClass = `status-${game.status}`;
+                const statusText = game.status === 'working' ? 'Working ✓' : 
+                                 game.status === 'partial' ? 'Partially Working ⚠' : 'Restored 🔄';
+                
+                const categoryMap = {
+                    '4kids': '4Kids',
+                    'promotional': 'Promotional',
+                    'others': 'Others',
+                    'channelpuzzle': 'Channel Puzzle',
+                    'chronicles': 'Chronicles',
+                    'minitoy': 'Minitoy'
+                };
+                
+                const gameCard = document.createElement('div');
+                gameCard.className = 'game-card';
+                gameCard.innerHTML = `
+                    <div class="game-year">${game.year}</div>
+                    <h3 class="game-title">${game.displayName}</h3>
+                    <div class="game-status ${statusClass}">${statusText}</div>
+                    <div class="game-category">Category: ${categoryMap[game.category] || game.category}</div>
+                    <div class="game-files">Files: ${game.files}</div>
+                    <a href="${game.filename}" class="game-link">Play Game →</a>
+                `;
+                gamesGrid.appendChild(gameCard);
+            });
+        }
+
+        // Render lost media function
+        function renderLostMedia(lostArray) {
+            lostList.innerHTML = '';
+            
+            lostArray.forEach(item => {
+                const li = document.createElement('li');
+                li.className = 'lost-item';
+                li.innerHTML = `
+                    <span class="lost-year">(${item.year})</span>
+                    <span class="lost-name"> ${item.name}</span>
+                    <div style="font-size: 0.9em; color: #aaa; margin-top: 5px;">${item.description}</div>
+                `;
+                lostList.appendChild(li);
+            });
+        }
+
+        // Event Listeners
+        sortSelect.addEventListener('change', filterAndSortGames);
+        statusSelect.addEventListener('change', filterAndSortGames);
+        categorySelect.addEventListener('change', filterAndSortGames);
+        searchInput.addEventListener('input', filterAndSortGames);
+
+        // Initial sort (by year)
+        filterAndSortGames();
+    </script>
+</body>
+</html>

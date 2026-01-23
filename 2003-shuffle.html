@@ -1,0 +1,361 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <Shuffle - Sonic (FoxBox)>Game Shuffle - Sonic (FoxBox) - Sonic Flash Games Archive</Shuffle - Sonic (FoxBox)>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        
+        body {
+            background: linear-gradient(135deg, #1a1a2e 0%, #16213e 100%);
+            color: #fff;
+            min-height: 100vh;
+            padding: 20px;
+            line-height: 1.6;
+        }
+        
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+        
+        .language-selector {
+            text-align: right;
+            margin-bottom: 20px;
+            padding: 10px;
+            background: rgba(255, 255, 255, 0.1);
+            border-radius: 10px;
+        }
+        
+        .lang-btn {
+            background: #0066cc;
+            color: white;
+            border: none;
+            padding: 8px 16px;
+            margin: 0 5px;
+            border-radius: 5px;
+            cursor: pointer;
+            transition: background 0.3s;
+            font-weight: 500;
+        }
+        
+        .lang-btn:hover {
+            background: #0052a3;
+        }
+        
+        .lang-btn.active {
+            background: #004080;
+            box-shadow: 0 0 0 2px #fff;
+        }
+        
+        .header {
+            text-align: center;
+            margin-bottom: 30px;
+            padding: 20px;
+            background: rgba(0, 102, 204, 0.2);
+            border-radius: 15px;
+            border: 2px solid #0066cc;
+        }
+        
+        .game-Shuffle - Sonic (FoxBox) {
+            font-size: 2.5em;
+            margin-bottom: 10px;
+            color: #00ccff;
+            text-shadow: 0 0 10px rgba(0, 204, 255, 0.5);
+        }
+        
+        .year-tag {
+            display: inline-block;
+            background: #ff6600;
+            color: white;
+            padding: 5px 15px;
+            border-radius: 20px;
+            font-weight: bold;
+            margin-bottom: 15px;
+        }
+        
+        .game-container {
+            background: rgba(0, 0, 0, 0.3);
+            border-radius: 15px;
+            padding: 20px;
+            margin-bottom: 30px;
+            text-align: center;
+            border: 2px solid #333;
+        }
+        
+        #swf-container {
+            width: 100%;
+            max-width: 800px;
+            height: 600px;
+            margin: 0 auto;
+            background: #000;
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 0 20px rgba(0, 0, 0, 0.5);
+        }
+        
+        .section {
+            background: rgba(255, 255, 255, 0.05);
+            border-radius: 10px;
+            padding: 20px;
+            margin-bottom: 20px;
+            border-left: 4px solid #0066cc;
+        }
+        
+        .section h2 {
+            color: #00ccff;
+            margin-bottom: 15px;
+            font-size: 1.5em;
+        }
+        
+        .navigation {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-top: 40px;
+            padding: 20px;
+            background: rgba(0, 0, 0, 0.3);
+            border-radius: 15px;
+            border-top: 2px solid #333;
+        }
+        
+        .nav-link {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            text-decoration: none;
+            color: #00ccff;
+            padding: 15px;
+            border-radius: 10px;
+            transition: all 0.3s;
+            min-width: 150px;
+        }
+        
+        .nav-link:hover {
+            background: rgba(0, 204, 255, 0.1);
+            transform: translateY(-3px);
+        }
+        
+        .nav-label {
+            font-weight: bold;
+            margin-bottom: 5px;
+            font-size: 1.1em;
+        }
+        
+        .nav-game {
+            font-size: 0.9em;
+            color: #ccc;
+            text-align: center;
+        }
+        
+        .index-link {
+            background: #0066cc;
+            color: white;
+            padding: 12px 25px;
+            border-radius: 10px;
+            text-decoration: none;
+            font-weight: bold;
+            transition: background 0.3s;
+        }
+        
+        .index-link:hover {
+            background: #0052a3;
+        }
+        
+        .status-badge {
+            display: inline-block;
+            padding: 3px 10px;
+            border-radius: 12px;
+            font-size: 0.8em;
+            font-weight: bold;
+            margin-left: 10px;
+        }
+        
+        .status-working {
+            background: #00cc00;
+            color: #003300;
+        }
+        
+        .status-partial {
+            background: #ff9900;
+            color: #663300;
+        }
+        
+        .status-restored {
+            background: #0099ff;
+            color: #003366;
+        }
+        
+        .flash-warning {
+            background: rgba(255, 204, 0, 0.1);
+            border: 2px solid #ffcc00;
+            padding: 15px;
+            border-radius: 10px;
+            margin-top: 20px;
+            text-align: center;
+        }
+        
+        @media (max-width: 768px) {
+            #swf-container {
+                height: 400px;
+            }
+            
+            .game-Shuffle - Sonic (FoxBox) {
+                font-size: 1.8em;
+            }
+            
+            .navigation {
+                flex-direction: column;
+                gap: 15px;
+            }
+            
+            .nav-link {
+                width: 100%;
+                margin-bottom: 10px;
+            }
+        }
+    </style>
+    <!-- Ruffle Flash Emulator -->
+    <script src="https://unpkg.com/@ruffle-rs/ruffle"></script>
+</head>
+<body>
+    <div class="container">
+        <!-- Language Selector -->
+        <div class="language-selector">
+            <button class="lang-btn active" id="btn-en" onclick="switchLanguage('en')">English</button>
+            <button class="lang-btn" id="btn-pt" onclick="switchLanguage('pt')">Português (BR)</button>
+        </div>
+        
+        <!-- Header Section -->
+        <header class="header">
+            <div class="year-tag">2003</div>
+            <h1 class="game-Shuffle - Sonic (FoxBox)" id="game-Shuffle - Sonic (FoxBox)-en">Shuffle - Sonic (FoxBox)</h1>
+            <h1 class="game-Shuffle - Sonic (FoxBox)" id="game-Shuffle - Sonic (FoxBox)-pt" style="display: none;">Shuffle - Sonic (FoxBox)</h1>
+        </header>
+        
+        <!-- Game Container -->
+        <div class="game-container">
+            <div id="swf-container">
+                <!-- SWF will be loaded here by Ruffle -->
+            </div>
+            <div class="flash-warning">
+                <p id="warning-en">This game requires Flash Player. Ruffle emulator is being used to run it in modern browsers.</p>
+                <p id="warning-pt" style="display: none;">Este jogo requer Flash Player. O emulador Ruffle está sendo usado para executá-lo em navegadores modernos.</p>
+            </div>
+        </div>
+        
+        <!-- Description Section -->
+        <div class="section">
+            <h2 id="desc-Shuffle - Sonic (FoxBox)-en">Description</h2>
+            <h2 id="desc-Shuffle - Sonic (FoxBox)-pt" style="display: none;">Descrição</h2>
+            <p id="desc-text-en">Apparently it was released by FoxBox in 2003. Notably, FoxBox was later more known as 4Kids, and was the company responsible for dubbing Sonic X. Found in this URL: http://web.archive.org/web/20030909152240/http://foxbox.tv:80/games/shuffle/shuffle_sonic1.php </p>
+            <p id="desc-text-pt" style="display: none;">Lançado pela FoxBox em 2003. URL original: http://web.archive.org/web/20030909152240/http://foxbox.tv:80/games/shuffle/shuffle_sonic1.php </p>
+        </div>
+        
+        <!-- Controls Section -->
+        <div class="section">
+            <h2 id="controls-Shuffle - Sonic (FoxBox)-en">Controls</h2>
+            <h2 id="controls-Shuffle - Sonic (FoxBox)-pt" style="display: none;">Controles</h2>
+            <p id="controls-text-en">Use your mouse to click and interact with the game elements.</p>
+            <p id="controls-text-pt" style="display: none;">Use o mouse para clicar e interagir com os elementos do jogo.</p>
+        </div>
+        
+        <!-- Game Information -->
+        <div class="section">
+            <h2 id="info-Shuffle - Sonic (FoxBox)-en">Game Information</h2>
+            <h2 id="info-Shuffle - Sonic (FoxBox)-pt" style="display: none;">Informações do Jogo</h2>
+            <p id="info-text-en"><strong>Status:</strong> <span class="status-badge status-working">Working</span></p>
+            <p id="info-text-pt" style="display: none;"><strong>Status:</strong> <span class="status-badge status-working">Funcionando</span></p>
+            <p id="info-files-en"><strong>Files:</strong> shuffle_sonic1.swf </p>
+            <p id="info-files-pt" style="display: none;"><strong>Arquivos:</strong> shuffle_sonic1.swf </p>
+            <p id="info-path-en"><strong>Path:</strong> /working/4Kids/</p>
+            <p id="info-path-pt" style="display: none;"><strong>Caminho:</strong> /working/4Kids/ </p>
+        </div>
+        
+        <!-- Navigation -->
+        <div class="navigation">
+            <a href="https://kavablox.github.io/sonic-puzzle/2002-minitoy.html" class="nav-link">
+                <span class="nav-label" id="prev-label-en">← Previous Game (Minitoy)</span>
+                <span class="nav-label" id="prev-label-pt" style="display: none;">← Jogo Anterior (Minitoy)</span>
+                <span class="nav-game" id="prev-game-en">(2002)</span>
+                <span class="nav-game" id="prev-game-pt" style="display: none;">(2002)</span>
+            </a>
+            
+            <a href="https://kavablox.github.io/sonic-puzzle/" class="index-link" id="index-link-en">Index / Main Menu</a>
+            <a href="https://kavablox.github.io/sonic-puzzle/" class="index-link" id="index-link-pt" style="display: none;">Índice / Menu Principal</a>
+            
+            <a href="https://kavablox.github.io/sonic-puzzle/2003-heroes-competition.html" class="nav-link">
+                <span class="nav-label" id="next-label-en">Next Game (Sonic Heroes Competition) →</span>
+                <span class="nav-label" id="next-label-pt" style="display: none;">Próximo Jogo (Sonic Heroes Competition) →</span>
+                <span class="nav-game" id="next-game-en"> (2003)</span>
+                <span class="nav-game" id="next-game-pt" style="display: none;"> (2003)</span>
+            </a>
+        </div>
+    </div>
+
+    <script>
+        // Language switching function
+        function switchLanguage(lang) {
+            // Update button states
+            document.getElementById('btn-en').classList.toggle('active', lang === 'en');
+            document.getElementById('btn-pt').classList.toggle('active', lang === 'pt');
+            
+            // Show/hide English content
+            const enElements = document.querySelectorAll('[id$="-en"]');
+            enElements.forEach(el => {
+                el.style.display = lang === 'en' ? '' : 'none';
+            });
+            
+            // Show/hide Portuguese content
+            const ptElements = document.querySelectorAll('[id$="-pt"]');
+            ptElements.forEach(el => {
+                el.style.display = lang === 'pt' ? '' : 'none';
+            });
+        }
+        
+        // Load SWF file using Ruffle
+        window.addEventListener('DOMContentLoaded', () => {
+            const container = document.getElementById('swf-container');
+            const swfPath = '/working/4Kids/shuffle_sonic1.swf'; // Change this path
+            
+            // Create embed element
+            const embed = document.createElement('embed');
+            embed.src = swfPath;
+            embed.width = '100%';
+            embed.height = '100%';
+            embed.type = 'application/x-shockwave-flash';
+            
+            container.appendChild(embed);
+            
+            // Initialize Ruffle
+            if (window.RufflePlayer) {
+                window.RufflePlayer.config = {
+                    autoplay: 'on',
+                    unmuteOverlay: 'hidden',
+                    backgroundColor: '#000000',
+                };
+                window.RufflePlayer.setup();
+            }
+        });
+    </script>
+</body>
+</html>
+
+Variáveis:
+TÍTULO
+TITLE
+ENGLISH PLACEHOLDER DESCRIPTION
+PORTUGUÊS PLACEHOLDER DESCRIÇÃO
+ENGLISH PLACEHOLDER CONTROLS
+PORTUGUÊS PLACEHOLDER CONTROLES
+/(CAMINHO)/
+PLACEHOLDER.swf
+(YEAR)
+(ANO)
+PLACEHOLDER.html
