@@ -1,0 +1,648 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xml> <!-- sharing -->
+	<item key="moduleSharePanel"><![CDATA[]]></item>
+	<item key="copyClipboardNotification"><![CDATA[COPIÉ]]></item>
+	<item key="overlayResumeLabel"><![CDATA[Continuer]]></item> 
+	<!-- sharing global -->	
+	<item key="shareGlobalTitle"><![CDATA[NIKE FOOTBALL. MY TIME IS NOW]]></item>
+	<item key="shareGlobalDescription"><![CDATA[Fais une visite guidée avec Pep, mesure-toi à CR7 et fais-toi couper les cheveux au Nike Barbershop.]]></item>
+	<item key="shareGlobalCaptionText"><![CDATA[Trouve les contenus cachés dans la vidéo. Tiens-toi prêt à réagir.]]></item>
+	<item key="shareGlobalTwitter"><![CDATA[Fais une visite guidée avec Pep. Mesure-toi à CR7. Regarde la vidéo attentivement, tiens-toi prêt à réagir ]]></item> 
+	<!-- sharing score -->
+	<item key="shareScoreTitle"><![CDATA[PARTAGE TON SCORE]]></item>
+	<item key="shareScoreDescription_start"><![CDATA[Prépare-toi à tout donner. J'ai trouvé ]]></item>
+	<item key="shareScoreDescription_end"><![CDATA[ des 9 contenus cachés dans la vidéo Nike Football.]]></item>
+	<item key="shareScoreDescription_found1_start"><![CDATA[Prépare-toi à tout donner. J'ai trouvé ]]></item>
+	<item key="shareScoreDescription_found1_end"><![CDATA[ des 9 contenus cachés dans la vidéo Nike Football.]]></item>
+	<item key="shareScoreCaptionText"><![CDATA[Combien peux-tu en trouver ?]]></item>
+	<item key="shareScoreTwitter_start"><![CDATA[Prépare-toi à tout donner. J'ai trouvé ]]></item>
+	<item key="shareScoreTwitter_end"><![CDATA[ des 9 contenus cachés dans la vidéo "My Time Is Now" de Nike. Peux-tu tous les trouver ? ]]></item>
+	<item key="shareScoreTwitter_found1_start"><![CDATA[Prépare-toi à tout donner. J'ai trouvé ]]></item>
+	<item key="shareScoreTwitter_found1_end"><![CDATA[ des 9 contenus cachés dans la vidéo "My Time Is Now" de Nike. Peux-tu tous les trouver ?]]></item> 
+	<!-- sharing pep -->
+	<item key="sharePepPrompt"><![CDATA[PARTAGE LA VISITE DE PEP]]></item>
+	<item key="sharePepTitle"><![CDATA[NIKE FOOTBALL. MY TIME IS NOW]]></item>
+	<item key="sharePepDescription"><![CDATA[Pep Guardiola a été mon guide privé à La Masia. Regarde ce qu'il faut être prêt à donner pour intégrer Barcelone.]]></item>
+	<item key="sharePepCaptionText"><![CDATA[Trouve Pep dans le film pour remporter ta visite guidée.]]></item>
+	<item key="sharePepTwitter"><![CDATA[Pep Guardiola m'a fait visiter La Masia. Trouve Pep dans le film pour remporter ta visite guidée privée. ]]></item> 
+	<!-- sharing ronaldo -->
+	<item key="shareRonaldoPrompt"><![CDATA[PARTAGE L’ENTRAÎNEMENT CR7]]></item>
+	<item key="shareRonaldoTitle"><![CDATA[NIKE FOOTBALL. MY TIME IS NOW]]></item>
+	<item key="shareRonaldoDescription_start"><![CDATA[JE SUIS ]]></item>
+	<item key="shareRonaldoDescription_end"><![CDATA[% RONALDO.]]></item>
+	<item key="shareRonaldoCaptionText"><![CDATA[Comment est-ce que tu te renforces ? Trouve Cristiano dans le film et montre de quoi tu es capable dans l'entraînement CR7.]]></item>
+	<item key="shareRonaldoTwitter_start"><![CDATA[JE SUIS ]]></item>
+	<item key="shareRonaldoTwitter_end"><![CDATA[% RONALDO. Comment est-ce que tu te renforces ? Trouve Cristiano dans le film et montre de quoi tu es capable dans l'entraînement CR7. ]]></item> 
+	<!-- sharing kitwall -->
+	<item key="shareKitWallPrompt"><![CDATA[PARTAGE L’EXPLORATION DES VESTIAIRES]]></item>
+	<item key="shareKitWallTitle"><![CDATA[NIKE FOOTBALL. MY TIME IS NOW]]></item>
+	<item key="shareKitWallDescription"><![CDATA[Trouve le mur de chaussures pour découvrir la dernière collection Nike Football. ]]></item>
+	<item key="shareKitWallCaptionText"><![CDATA[]]></item>
+	<item key="shareKitWallTwitter"><![CDATA[Trouve le mur de chaussures dans le film pour découvrir la dernière collection Nike Football. ]]></item> 
+	<!-- sharing psych test -->
+	<item key="sharePsychTestPrompt"><![CDATA[PARTAGE TON QI FOOTBALLISTIQUE]]></item>
+	<item key="sharePsychTestTitle"><![CDATA[NIKE FOOTBALL. MY TIME IS NOW]]></item>
+	<item key="sharePsychTestDescription_start"><![CDATA[Mon QI footballistique s'élève à ]]></item>
+	<item key="sharePsychTestDescription_end"><![CDATA[. Testons ton intelligence.]]></item>
+	<item key="sharePsychTestCaptionText"><![CDATA[Trouve Laurent Blanc dans la vidéo et teste tes connaissances en football.]]></item>
+	<item key="sharePsychTestTwitter_start"><![CDATA[Mon QI footballistique s'élève à ]]></item>
+	<item key="sharePsychTestTwitter_end"><![CDATA[. Trouve Laurent Blanc dans la vidéo et teste tes connaissances en football. ]]></item> 
+	<!-- sharing barbershop -->
+	<item key="shareBarbershopPrompt"><![CDATA[PARTAGE LE NIKE BARBERSHOP]]></item>
+	<item key="shareBarbershopTitle"><![CDATA[NIKE FOOTBALL. MY TIME IS NOW]]></item>
+	<item key="shareBarbershopDescription"><![CDATA[ Tu as du style ? Trouve le portrait de Ronaldo dans le film et fais-toi couper les cheveux dans le Nike Barbershop.]]></item>
+	<item key="shareBarbershopCaptionText"><![CDATA[]]></item>
+	<item key="shareBarbershopTwitter"><![CDATA[ Tu as du style ? Trouve le portrait de Ronaldo dans le film et fais-toi couper les cheveux dans le Nike Barbershop. ]]></item> 
+	<!-- sharing sega -->
+	<item key="shareSegaPrompt"><![CDATA[PARTAGE SONIC X VAPOR]]></item>
+	<item key="shareSegaTitle"><![CDATA[NIKE FOOTBALL. MY TIME IS NOW]]></item>
+	<item key="shareSegaDescription_start"><![CDATA[Tu penses être rapide ? Je viens juste de marquer ]]></item>
+	<item key="shareSegaDescription_end"><![CDATA[ points sur Sonic X Vapor. Essaie de faire mieux.]]></item>
+	<item key="shareSegaCaptionText"><![CDATA[Trouve la chaussure Mercurial dans le film pour jouer.]]></item>
+	<item key="shareSegaTwitter_start"><![CDATA[Tu penses être rapide ? Je viens juste de marquer ]]></item>
+	<item key="shareSegaTwitter_end"><![CDATA[ points sur Sonic X Vapor. Trouve la chaussure Mercurial dans le film pour jouer. ]]></item> 
+	
+	<!-- controls -->
+	<item key="qualityLabelLow"><![CDATA[360p]]></item>
+	<item key="qualityLabelMid"><![CDATA[540p]]></item>
+	<item key="qualityLabelHigh"><![CDATA[720p]]></item>
+	<item key="moduleControlExit"><![CDATA[FERMER]]></item> 
+	
+	<!-- module tags -->
+	<item key="module_tag_pep"><![CDATA[LA VISITE DE PEP]]></item>
+	<item key="module_tag_ronaldo"><![CDATA[L'ENTRAÎNEMENT CR7]]></item>
+	<item key="module_tag_psychtest"><![CDATA[LE QI FOOTBALLISTIQUE]]></item>
+	<item key="module_tag_kitwall"><![CDATA[LES VESTIAIRES]]></item>
+	<item key="module_tag_thechance"><![CDATA[THE CHANCE]]></item>
+	<item key="module_tag_betterworld"><![CDATA[NIKE BETTER WORLD]]></item>
+	<item key="module_tag_barbershop"><![CDATA[NIKE BARBERSHOP]]></item>
+	<item key="module_tag_fuelband"><![CDATA[FUELBAND]]></item>
+	<item key="module_tag_sega"><![CDATA[SONIC X VAPOR]]></item> 
+	
+	<!-- player profiles -->
+	<item key="player_profile_dob"><![CDATA[DATE DE NAISSANCE]]></item>
+	<item key="player_profile_social_before_name"><![CDATA[SUIVRE]]></item>
+	
+	<item key="vanderwiel_firstname"><![CDATA[GREGORY]]></item>
+	<item key="vanderwiel_surname"><![CDATA[VAN DER WIEL]]></item>
+	<item key="vanderwiel_number"><![CDATA[2]]></item>
+	<item key="vanderwiel_dob"><![CDATA[03/02/1988]]></item>
+	<item key="vanderwiel_story"><![CDATA["LORSQUE MON CLUB N'A PAS ÉTÉ EN MESURE DE M'OFFRIR UN CONTRAT PROFESSIONNEL, J'AI SIGNÉ EN TANT QU'AMATEUR, JUSTE POUR LEUR PROUVER QUE J'EN ÉTAIS CAPABLE."]]></item>
+	
+	<item key="sneijder_firstname"><![CDATA[WESLEY]]></item>
+	<item key="sneijder_surname"><![CDATA[SNEIJDER]]></item>
+	<item key="sneijder_number"><![CDATA[10]]></item>
+	<item key="sneijder_dob"><![CDATA[09/06/1984]]></item>
+	<item key="sneijder_story"><![CDATA["À 12 ANS, UN ENTRAÎNEUR M'A DIT QUE J'ÉTAIS TROP PETIT POUR Y ARRIVER. À 14 ANS, ON ME L'A RÉPÉTÉ. À 19 ANS, J'AI FAIT MES DÉBUTS DANS LA SÉLECTION NÉERLANDAISE.»]]></item>
+	
+	<item key="lloris_firstname"><![CDATA[HUGO]]></item>
+	<item key="lloris_surname"><![CDATA[LLORIS]]></item>
+	<item key="lloris_number"><![CDATA[1]]></item>
+	<item key="lloris_dob"><![CDATA[26/12/1986]]></item>
+	<item key="lloris_story"><![CDATA["C'EST RARE POUR UN GARDIEN DE BUT D'ÊTRE CAPITAINE DE SA SÉLECTION NATIONALE, MAIS IL FAUT Y CROIRE, ON PEUT ÊTRE UN LEADER À N'IMPORTE QUEL POSTE."]]></item>
+	
+	<item key="strootman_firstname"><![CDATA[KEVIN]]></item>
+	<item key="strootman_surname"><![CDATA[STROOTMAN]]></item>
+	<item key="strootman_number"><![CDATA[8]]></item>
+	<item key="strootman_dob"><![CDATA[13/02/1990]]></item>
+	<item key="strootman_story"><![CDATA["J’AVAIS L'HABITUDE DE JOUER DEVANT 6000 PERSONNES. LA SAISON SUIVANTE, JE ME SUIS RETROUVÉ DEVANT 50 000. IL FAUT OBVLIER LA PRESSION ET JOUER COMME TU EN AS L'HABITUDE."]]></item>
+	
+	<item key="vandervaart_firstname"><![CDATA[RAFAEL]]></item>
+	<item key="vandervaart_surname"><![CDATA[VAN DER VAART]]></item>
+	<item key="vandervaart_number"><![CDATA[11]]></item>
+	<item key="vandervaart_dob"><![CDATA[11/02/1983]]></item>
+	<item key="vandervaart_story"><![CDATA["QUAND J'ÉTAIS EN CENTRE DE FORMATION, JE VOULAIS ÊTRE PRO. QUAND JE SUIS PASSÉ PRO, J'AI VOULU INTÉGRER LA SÉLECTION NATIONALE. IL FAUT TOUJOURS EN VOULOIR PLUS."]]></item>
+	
+	<item key="sakho_firstname"><![CDATA[MAMADOU]]></item>
+	<item key="sakho_surname"><![CDATA[SAKHO]]></item>
+	<item key="sakho_number"><![CDATA[3]]></item>
+	<item key="sakho_dob"><![CDATA[13/02/1990]]></item>
+	<item key="sakho_story"><![CDATA["LE PSG M'A DEMANDÉ D'ÊTRE CAPITAINE À 17 ANS. LE PLUS JEUNE CAPITAINE DE L'HISTOIRE. JE N'AVAIS PAS PEUR, J'AI DIT 'PAS DE PROBLÈME'."]]></item>
+	
+	<item key="mvila_firstname"><![CDATA[YANN]]></item>
+	<item key="mvila_surname"><![CDATA[M'VILA]]></item>
+	<item key="mvila_number"><![CDATA[17]]></item>
+	<item key="mvila_dob"><![CDATA[29/06/1990]]></item>
+	<item key="mvila_story"><![CDATA["J'AVAIS 15 ANS. JE NE SAVAIS PAS QU'IL Y AVAIT UN RECRUTEUR DANS LES GRADINS. J'AI TOUT DONNÉ, COMME D'HABITUDE. C'EST COMME ÇA QUE J'AI GAGNÉ MA PLACE EN CENTRE DE FORMATION."]]></item>
+	
+	<item key="ozil_firstname"><![CDATA[MESUT]]></item>
+	<item key="ozil_surname"><![CDATA[ÖZIL]]></item>
+	<item key="ozil_number"><![CDATA[10]]></item>
+	<item key="ozil_dob"><![CDATA[15/10/1988]]></item>
+	<item key="ozil_story"><![CDATA["CERTAINS ONT SOIF DE BUTS. MOI, J'AI SOIF DE PASSES DÉCISSIVES. POUR MOI, C'EST AUSSI BEAU QUE DE MARQUER."]]></item>
+	
+	<item key="gotze_firstname"><![CDATA[MARIO]]></item>
+	<item key="gotze_surname"><![CDATA[GÖTZE]]></item>
+	<item key="gotze_number"><![CDATA[19]]></item>
+	<item key="gotze_dob"><![CDATA[03/06/1992]]></item>
+	<item key="gotze_story"><![CDATA["J'AI REMPORTÉ LE CHAMPIONNAT À 18 ANS. LES GENS DISENT QUE C'EST JEUNE. MAIS JE M'ENTRAÎNE POUR ÇA DEPUIS QUE J'AI 10 ANS."]]></item>
+	
+	<item key="wilshere_firstname"><![CDATA[JACK]]></item>
+	<item key="wilshere_surname"><![CDATA[WILSHERE]]></item>
+	<item key="wilshere_number"><![CDATA[8]]></item>
+	<item key="wilshere_dob"><![CDATA[01/01/1992]]></item>
+	<item key="wilshere_story"><![CDATA["À 17 ANS, J'AI DIT À ARSÈNE QUE J'ÉTAIS PRÊT. QUOI QU'IL ARRIVE, IL FAUT CROIRE EN SOI."]]></item>
+	
+	<item key="pastore_firstname"><![CDATA[JAVIER]]></item>
+	<item key="pastore_surname"><![CDATA[PASTORE]]></item>
+	<item key="pastore_number"><![CDATA[23]]></item>
+	<item key="pastore_dob"><![CDATA[20/06/1989]]></item>
+	<item key="pastore_story"><![CDATA["ON M'A DIT QUE J'ÉTAIS TROP LÉGER, TROP MINCE, PAS DANS LA NORME. IL NE FAUT PAS ÉCOUTER TOUT LE MONDE."]]></item>
+	
+	<item key="neymar_firstname"><![CDATA[NEYMAR]]></item>
+	<item key="neymar_surname"><![CDATA[NEYMAR]]></item>
+	<item key="neymar_number"><![CDATA[11]]></item>
+	<item key="neymar_dob"><![CDATA[02/05/1992]]></item>
+	<item key="neymar_story"><![CDATA["QUAND ON EST JEUNE, PERSONNE NE S'ATTEND À CE QU'ON SOIT PARFAIT. ÇA TE PERMET DE TOUT TENTER."]]></item>
+	
+	<item key="ribery_firstname"><![CDATA[FRANCK]]></item>
+	<item key="ribery_surname"><![CDATA[RIBÉRY]]></item>
+	<item key="ribery_number"><![CDATA[7]]></item>
+	<item key="ribery_dob"><![CDATA[04/07/1983]]></item>
+	<item key="ribery_story"><![CDATA["UNE FOIS, J'AI CONDUIT TOUTE LA NUIT POUR ALLER FAIRE UN ESSAI ET J'AI JOUÉ SANS AVOIR DORMI PARCE QUE J'AVAIS BESOIN DE CE CONTRAT."]]></item>
+	
+	<item key="pirlo_firstname"><![CDATA[ANDREA]]></item>
+	<item key="pirlo_surname"><![CDATA[PIRLO]]></item>
+	<item key="pirlo_number"><![CDATA[21]]></item>
+	<item key="pirlo_dob"><![CDATA[19/05/1979]]></item>
+	<item key="pirlo_story"><![CDATA["MON ANCIEN CLUB NE M'A PAS PROLONGÉ. ÇA NE M'A PAS BLESSÉ. AU CONTRAIRE, J'AI VU ÇA COMME UNE OCCASION DE FAIRE MES PREUVES."]]></item>
+	
+	<item key="turan_firstname"><![CDATA[ARDA]]></item>
+	<item key="turan_surname"><![CDATA[TURAN]]></item>
+	<item key="turan_number"><![CDATA[14]]></item>
+	<item key="turan_dob"><![CDATA[30/01/1987]]></item>
+	<item key="turan_story"><![CDATA["POUR LES GRANDS MATCHS, J'IMAGINE QUE JE SUIS DE RETOUR DANS LA RUE AVEC MES POTES. ÇA M'AIDE À JOUER À L'INSTINCT."]]></item>
+	
+	<item key="arshavin_firstname"><![CDATA[ANDREI]]></item>
+	<item key="arshavin_surname"><![CDATA[ARSHAVIN]]></item>
+	<item key="arshavin_number"><![CDATA[10]]></item>
+	<item key="arshavin_dob"><![CDATA[29/05/1981]]></item>
+	<item key="arshavin_story"><![CDATA["LORS DE MA PREMIÈRE SAISON, J'AI JOUÉ À 5 POSTES DIFFÉRENTS. JE M'EN FOUTAIS, JE VOULAIS JUSTE ÊTRE SUR LE TERRAIN."]]></item>
+	
+	<item key="lewandowski_firstname"><![CDATA[ROBERT]]></item>
+	<item key="lewandowski_surname"><![CDATA[LEWANDOWSKI]]></item>
+	<item key="lewandowski_number"><![CDATA[9]]></item>
+	<item key="lewandowski_dob"><![CDATA[21/08/1988]]></item>
+	<item key="lewandowski_story"><![CDATA["J'AI MARQUÉ SUR UNE TALONNADE LORS DE MON PREMIER MATCH. J'AVAIS RÉPÉTÉ LE GESTE AU MOINS 100 FOIS, DONC JE N'ÉTAIS PAS AUSSI SURPRIS QUE LES AUTRES."]]></item>
+	
+	<item key="welbeck_firstname"><![CDATA[DANNY]]></item>
+	<item key="welbeck_surname"><![CDATA[WELBECK]]></item>
+	<item key="welbeck_number"><![CDATA[17]]></item>
+	<item key="welbeck_dob"><![CDATA[26/11/1990]]></item>
+	<item key="welbeck_story"><![CDATA["LA PREMIÈRE FOIS QU'UN CLUB M'A REJETÉ, ÇA NE M'A PAS AFFECTÉ. QUELQUES MOIS PLUS TARD, JE SIGNAIS AVEC UNITED."]]></item>
+	
+	<item key="modric_firstname"><![CDATA[LUKA]]></item>
+	<item key="modric_surname"><![CDATA[MODRIC]]></item>
+	<item key="modric_number"><![CDATA[10]]></item>
+	<item key="modric_dob"><![CDATA[09/09/1985]]></item>
+	<item key="modric_story"><![CDATA["JE TRAVAILLAIS AVANT, PENDANT ET APRÈS L'ENTRAÎNEMENT. CELA M'A APPORTÉ L'ASSURANCE DONT J'AVAIS BESOIN POUR Y ARRIVER. ]]></item>
+
+	<item key="chancekid_firstname"><![CDATA[MUSTAPHA]]></item>
+	<item key="chancekid_surname"><![CDATA[TALINE]]></item>
+	<item key="chancekid_number"><![CDATA[10]]></item>
+	<item key="chancekid_dob"><![CDATA[08/07/1989]]></item>
+	<item key="chancekid_story"><![CDATA["J'AVAIS 21 ANS QUAND JE ME SUIS INSCRIT À 'THE CHANCE'. MES COÉQUIPIERS TROUVAIENT QUE J'ÉTAIS TROP VIEUX. JE ME DEMANDE CE QU'ILS FONT AUJOURD'HUI."]]></item> 
+	
+	<!-- module pause -->
+	<item key="module_pause_exit"><![CDATA[RETOUR À LA VIDÉO]]></item> 
+	
+	<!-- kitwall -->
+	<item key="exit_tool_tip"><![CDATA[RETOUR À LA VIDÉO]]></item>
+	
+	<item key="product1_name"><![CDATA[LA TENUE DU<br/>BRÉSIL<br/>2012/13]]></item>
+	<item key="product1_detail"><![CDATA[]]></item>
+	<item key="product1_button"><![CDATA[VOIR LA COLLECTION]]></item>
+	<item key="product1_URL"><![CDATA[http://store.nike.com/?l=shop,pwp,c-300/hf-4294932806/t-CBF]]></item>
+	
+	<item key="product2_name"><![CDATA[LA TENUE DE<br/>LA FRANCE<br/>2012/13]]></item>
+	<item key="product2_detail"><![CDATA[]]></item>
+	<item key="product2_button"><![CDATA[VOIR LA COLLECTION]]></item>
+	<item key="product2_URL"><![CDATA[http://store.nike.com/?l=shop,pwp,c-300/hf-4294935660/t-FFF]]></item>
+	
+	<item key="product3_name"><![CDATA[<br/>LA TENUE DES<br/>PAYS-BAS<BR/>2012/13]]></item>
+	<item key="product3_detail"><![CDATA[]]></item>
+	<item key="product3_button"><![CDATA[VOIR LA COLLECTION]]></item>
+	<item key="product3_URL"><![CDATA[http://store.nike.com/?l=shop,pwp,c-300/hf-4294950527/t-Netherlands]]></item>
+	
+	<item key="product4_name"><![CDATA[LA TENUE DU<br/>PORTUGAL<br/>2012/13]]></item>
+	<item key="product4_detail"><![CDATA[]]></item>
+	<item key="product4_button"><![CDATA[VOIR LA COLLECTION]]></item>
+	<item key="product4_URL"><![CDATA[http://store.nike.com/?l=shop,pwp,c-300/hf-4294950521/t-Portugal]]></item>
+	
+	<item key="product5_name"><![CDATA[LA TENUE DES<br/>ÉTATS-UNIS<br/>2012/13]]></item>
+	<item key="product5_detail"><![CDATA[]]></item>
+	<item key="product5_button"><![CDATA[VOIR LA COLLECTION]]></item>
+	<item key="product5_URL"><![CDATA[http://store.nike.com/?l=shop,pwp,c-300/hf-4294945315+91001124]]></item>
+	
+	<item key="product6_name"><![CDATA[COLLECTION<br/>« EN DEHORS<br/>DU TERRAIN »]]></item>
+	<item key="product6_detail"><![CDATA[]]></item>
+	<item key="product6_button"><![CDATA[EN SAVOIR PLUS]]></item>
+	<item key="product6_URL"><![CDATA[http://store.nike.com/?l=shop,pwp,c-300/hf-787+1031401]]></item>
+	
+	<item key="product7_name"><![CDATA[TRAINING<br/>TOP]]></item>
+	<item key="product7_detail"><![CDATA[]]></item>
+	<item key="product7_button"><![CDATA[EN SAVOIR PLUS]]></item>
+	<item key="product7_URL"><![CDATA[http://store.nike.com/?l=shop,pwp,c-300/hf-787+792+1006908+4294966282/t-MEN%27S_FOOTBALL_TOPS]]></item>
+	
+	<item key="product8_name"><![CDATA[NIKE PRO<br/>COMBAT]]></item>
+	<item key="product8_detail"><![CDATA[]]></item>
+	<item key="product8_button"><![CDATA[EN SAVOIR PLUS]]></item>
+	<item key="product8_URL"><![CDATA[http://store.nike.com/?l=shop,pwp,c-300/hf-787+1006908+4294936245/t-Nike_Pro_Combat]]></item>
+	
+	<item key="product9_name"><![CDATA[NIKE PRO<br/>COMBAT]]></item>
+	<item key="product9_detail"><![CDATA[]]></item>
+	<item key="product9_button"><![CDATA[EN SAVOIR PLUS]]></item>
+	<item key="product9_URL"><![CDATA[http://store.nike.com/?l=shop,pwp,c-300/hf-787+1006908+4294936245/t-Nike_Pro_Combat]]></item>
+	
+	<item key="product10_name"><![CDATA[MERCURIAL]]></item>
+	<item key="product10_detail"><![CDATA[LA VITESSE EXPLOSIVE]]></item>
+	<item key="product10_button"><![CDATA[EN SAVOIR PLUS]]></item>
+	<item key="product10_URL"><![CDATA[http://store.nike.com/?l=shop,pwp,c-300/hf-787+791+1014003/t-Men%27s_Football_Mercurial_Footwear]]></item>
+	
+	<item key="product11_name"><![CDATA[CTR360]]></item>
+	<item key="product11_detail"><![CDATA[LE CONTRÔLE MAXIMAL]]></item>
+	<item key="product11_button"><![CDATA[EN SAVOIR PLUS]]></item>
+	<item key="product11_URL"><![CDATA[http://store.nike.com/?l=shop,pwp,c-300/hf-787+791+1020504/t-Men%27s_Football_CTR360_Footwear/ipp-48/pn-1]]></item>
+	
+	<item key="product12_name"><![CDATA[TIEMPO]]></item>
+	<item key="product12_detail"><![CDATA[LA CLASSE ABSOLUE]]></item>
+	<item key="product12_button"><![CDATA[EN SAVOIR PLUS]]></item>
+	<item key="product12_URL"><![CDATA[http://store.nike.com/?l=shop,pwp,c-300/hf-787+791+1006369/t-Men%27s_Football_Tiempo_Footwear]]></item>
+	
+	<item key="product13_name"><![CDATA[T90]]></item>
+	<item key="product13_detail"><![CDATA[LA PRÉCISION ULTIME]]></item>
+	<item key="product13_button"><![CDATA[EN SAVOIR PLUS]]></item>
+	<item key="product13_URL"><![CDATA[http://store.nike.com/?l=shop,pwp,c-300/hf-787+1006373+791/t-Men%27s_Football_T90_Footwear/ipp-48/pn-1]]></item>
+	
+	<item key="product14_name"><![CDATA[AIR MAX<br/>90 iD]]></item>
+	<item key="product14_detail"><![CDATA[]]></item>
+	<item key="product14_button"><![CDATA[EN SAVOIR PLUS]]></item>
+	<item key="product14_URL"><![CDATA[http://store.nike.com/nl/?l=shop,pwp,c-300/hf-91001124+4294907597]]></item>
+	
+	<item key="product15_name"><![CDATA[CORTEZ]]></item>
+	<item key="product15_detail"><![CDATA[CHAUSSURE POUR HOMME]]></item>
+	<item key="product15_button"><![CDATA[EN SAVOIR PLUS]]></item>
+	<item key="product15_URL"><![CDATA[http://store.nike.com/?l=shop,pwp,c-300/hf-1006908+787+1031401]]></item>
+	
+	<item key="product16_name"><![CDATA[TENNIS<br/>CLASSIC]]></item>
+	<item key="product16_detail"><![CDATA[]]></item>
+	<item key="product16_button"><![CDATA[EN SAVOIR PLUS]]></item>
+	<item key="product16_URL"><![CDATA[http://store.nike.com/?Al=shop,pwp,c-300/hf-787+791+1014011+91001128/t-Nike_Sportswear]]></item>
+	
+	<item key="product17_name"><![CDATA[STREET<br/>GATO]]></item>
+	<item key="product17_detail"><![CDATA[]]></item>
+	<item key="product17_button"><![CDATA[EN SAVOIR PLUS]]></item>
+	<item key="product17_URL"><![CDATA[http://store.nike.com/?l=shop,pwp,c-300/hf-787+791+1014135/t-Men%27s_Football_Nike_5_Footwear]]></item>
+	
+	<item key="product18_name"><![CDATA[STREET<br/>GATO]]></item>
+	<item key="product18_detail"><![CDATA[]]></item>
+	<item key="product18_button"><![CDATA[EN SAVOIR PLUS]]></item>
+	<item key="product18_URL"><![CDATA[http://store.nike.com/?l=shop,pwp,c-300/hf-787+791+1014135/t-Men%27s_Football_Nike_5_Footwear]]></item>
+	
+	<item key="product19_name"><![CDATA[PANTALON<br/>SPORTSWEAR]]></item>
+	<item key="product19_detail"><![CDATA[]]></item>
+	<item key="product19_button"><![CDATA[EN SAVOIR PLUS]]></item>
+	<item key="product19_URL"><![CDATA[http://store.nike.com/?l=shop,pwp,c-300/hf-787+792+1014011+1014039/t-Nike_Sportswear_Trousers]]></item>
+	
+	<item key="product20_name"><![CDATA[PANTALON<br/>SPORTSWEAR]]></item>
+	<item key="product20_detail"><![CDATA[]]></item>
+	<item key="product20_button"><![CDATA[EN SAVOIR PLUS]]></item>
+	<item key="product20_URL"><![CDATA[http://store.nike.com/?l=shop,pwp,c-300/hf-787+792+1014011+1014039/t-Nike_Sportswear_Trousers]]></item>
+	
+	<item key="product21_name"><![CDATA[TEE-SHIRT</BR>FUTURA]]></item>
+	<item key="product21_detail"><![CDATA[]]></item>
+	<item key="product21_button"><![CDATA[EN SAVOIR PLUS]]></item>
+	<item key="product21_URL"><![CDATA[http://store.nike.com/?l=shop,pwp,c-300/hf-787+792+1014011+1014029/t-Nike_Sportswear_T-Shirts]]></item>
+	
+	<item key="product22_name"><![CDATA[GS POLO]]></item>
+	<item key="product22_detail"><![CDATA[]]></item>
+	<item key="product22_button"><![CDATA[EN SAVOIR PLUS]]></item>
+	<item key="product22_URL"><![CDATA[http://store.nike.com/?l=shop,pwp,c-300/hf-787+792+1006908+1014028/t-MEN%27S_FOOTBALL_POLOS]]></item>
+	
+	<item key="product23_name"><![CDATA[BALLON<br/>NIKE<br/>MAXIM]]></item>
+	<item key="product23_detail"><![CDATA[]]></item>
+	<item key="product23_button"><![CDATA[EN SAVOIR PLUS]]></item>
+	<item key="product23_URL"><![CDATA[http://store.nike.com/?l=shop,pwp,c-300/hf-787+793+1006908+1014047/t-FOOTBALL_BALLS]]></item>
+	
+	<item key="product24_name"><![CDATA[VESTE<BR/>"TRACK JACKET"]]></item>
+	<item key="product24_detail"><![CDATA[]]></item>
+	<item key="product24_button"><![CDATA[EN SAVOIR PLUS]]></item>
+	<item key="product24_URL"><![CDATA[http://store.nike.com/?l=shop,pwp,c-300/hf-787+792+1006908+1014027/t-MEN%27S_FOOTBALL_JACKETS]]></item>
+	
+	<item key="product25_name"><![CDATA[VESTE<BR/>"LEBRON ANTHEM"]]></item>
+	<item key="product25_detail"><![CDATA[]]></item>
+	<item key="product25_button"><![CDATA[EN SAVOIR PLUS]]></item>
+	<item key="product25_URL"><![CDATA[http://store.nike.com/?l=shop,pwp,c-300/hf-787+792+1006904+1014027/t-Men%27s_Basketball_Jackets]]></item>
+	
+	<item key="product26_name"><![CDATA[VESTE<BR/>"SATURDAY JACKET"]]></item>
+	<item key="product26_detail"><![CDATA[]]></item>
+	<item key="product26_button"><![CDATA[EN SAVOIR PLUS]]></item>
+	<item key="product26_URL"><![CDATA[http://store.nike.com/?l=shop,pwp,c-300/hf-787+792+1006908+1014027/t-MEN%27S_FOOTBALL_JACKETS]]></item>
+	
+	<item key="product27_name"><![CDATA[LEBRON 9]]></item>
+	<item key="product27_detail"><![CDATA[]]></item>
+	<item key="product27_button"><![CDATA[EN SAVOIR PLUS]]></item>
+	<item key="product27_URL"><![CDATA[http://store.nike.com/?l=shop,pwp,c-300/hf-787+791+1020404/t-LeBron_James]]></item>
+	
+	<item key="product28_name"><![CDATA[SAC DE<br/>FOOTBALL<br/>NIKE]]></item>
+	<item key="product28_detail"><![CDATA[]]></item>
+	<item key="product28_button"><![CDATA[EN SAVOIR PLUS]]></item>
+	<item key="product28_URL"><![CDATA[http://store.nike.com/?l=shop,pwp,c-300/hf-787+793+1006908+1014046/t-FOOTBALL_BAGS]]></item>
+	
+	<item key="product29_name"><![CDATA[GS POLO]]></item>
+	<item key="product29_detail"><![CDATA[]]></item>
+	<item key="product29_button"><![CDATA[VOIR LA COLLECTION]]></item>
+	<item key="product29_URL"><![CDATA[http://store.nike.com/?l=shop,pwp,c-300/hf-787+792+1006908+1014028/t-MEN%27S_FOOTBALL_POLOS]]></item>
+		
+	<item key="room1_name"><![CDATA[PANTALONS NSW]]></item>
+	<item key="room2_name"><![CDATA[LA COLLECTION PAYS-BAS]]></item>
+	<item key="room3_name"><![CDATA[LA COLLECTION FRANCE]]></item>
+	<item key="room4_name"><![CDATA[VÊTEMENT NSW]]></item>
+	<item key="room5_name"><![CDATA[VÊTEMENT NSW]]></item>
+	<item key="room6_name"><![CDATA[CHAUSSURE NSW]]></item>
+	<item key="room7_name"><![CDATA[BALLON DE FOOTBALL MAXIM]]></item>
+	<item key="room8_name"><![CDATA[MERCURIAL]]></item>
+	<item key="room9_name"><![CDATA[NIKE ID]]></item>
+	<item key="room10_name"><![CDATA[LA COLLECTIONS DES ÉQUIPES NATIONALES]]></item>
+	<item key="room11_name"><![CDATA[CHAUSSURES NSW]]></item>
+	<item key="room12_name"><![CDATA[LA COLLECTION D'ENTRAÎNEMENT]]></item>
+	<item key="room13_name"><![CDATA[LA COLLECTION LEBRON]]></item>
+	<item key="room14_name"><![CDATA[VÊTEMENT NSW]]></item>
+	<item key="room15_name"><![CDATA[CTR360]]></item>
+	<item key="room16_name"><![CDATA[TIEMPO]]></item>
+	<item key="room17_name"><![CDATA[T90]]></item> 
+	
+	<!-- ronaldo -->
+	<item key="ronaldo_repetitions"><![CDATA[Répétitions]]></item>
+	
+	<item key="ronaldo_setPace"><![CDATA[QUELLE CADENCE?]]></item>
+	<item key="ronaldo_generic_head"><![CDATA[ENTRAÎNEMENT EN SALLE]]></item>
+	
+	<item key="ronaldo_intro_head"><![CDATA[L'ENTRAÎNEMENT DE RONALDO]]></item>
+	<item key="ronaldo_intro_VO_1"><![CDATA["Bienvenue dans l'ENTRAÎNEMENT CR7."]]></item>
+	<item key="ronaldo_intro_VO_2"><![CDATA["Pour améliorer ton jeu, sois en parfaite condition physique."]]></item>
+	<item key="ronaldo_intro_VO_3"><![CDATA["POMPES INVERSÉES."]]></item>
+
+	<item key="ronaldo_intro_label1"><![CDATA[ENTRAÎNEMENT FRACTIONNÉ]]></item>
+	<item key="ronaldo_intro_label2"><![CDATA[ABDOS AVEC BALLON]]></item>
+	<item key="ronaldo_intro_label3"><![CDATA[POMPES SURÉLEVÉES]]></item>
+	<item key="ronaldo_intro_label4"><![CDATA[POMPES INVERSÉES]]></item>
+	
+	<item key="ronaldo_chinups_head"><![CDATA[TRACTIONS]]></item>
+	<item key="ronaldo_chinups_slow"><![CDATA["ALLEZ!"]]></item>
+	<item key="ronaldo_chinups_slow_fact"><![CDATA[On s’endort là.<br/>Refais l’exercice.]]></item>	
+	<item key="ronaldo_chinups_perfect"><![CDATA["PARFAIT !"]]></item>
+	<item key="ronaldo_chinups_perfect_fact"><![CDATA[Recommence 10 fois.<BR/>3 séries.]]></item>
+	<item key="ronaldo_chinups_fast"><![CDATA["NE JOUE PAS LES ACROBATES!"]]></item>
+	<item key="ronaldo_chinups_fast_fact"><![CDATA[Ralentis.<BR/>Maintiens le dos droit.]]></item>	
+		
+	<item key="ronaldo_chinups_btn_slow"><![CDATA[3X – Lent]]></item>
+	<item key="ronaldo_chinups_btn_perfect"><![CDATA[10X – Medium]]></item>
+	<item key="ronaldo_chinups_btn_fast"><![CDATA[25X – Rapide]]></item>
+	
+	<item key="ronaldo_twists_head"><![CDATA[ABDOS AVEC BALLON]]></item>
+	<item key="ronaldo_twists_slow"><![CDATA["TU ES AU MAXIMUM ?"]]></item>
+	<item key="ronaldo_twists_slow_fact"><![CDATA[Accélère.<br/>Refais l’exercice.]]></item>
+	<item key="ronaldo_twists_perfect"><![CDATA["PARFAIT !"]]></item>
+	<item key="ronaldo_twists_perfect_fact"><![CDATA[Recommence 20 fois.<BR/>3 séries.]]></item>
+	<item key="ronaldo_twists_fast"><![CDATA["CE N'EST PAS DE LA LUTTE !"]]></item>
+	<item key="ronaldo_twists_fast_fact"><![CDATA[Ralentis.<BR/>Maintiens les bras tendus.]]></item>
+	
+	<item key="ronaldo_twists_btn_slow"><![CDATA[5X – Lent]]></item>
+	<item key="ronaldo_twists_btn_perfect"><![CDATA[20X – Medium]]></item>
+	<item key="ronaldo_twists_btn_fast"><![CDATA[100X – Rapide]]></item>
+
+	<item key="ronaldo_squats_head"><![CDATA[SQUATS]]></item>
+	<item key="ronaldo_squats_slow"><![CDATA["PLUS VITE, PLUS VITE !"]]></item>
+	<item key="ronaldo_squats_slow_fact"><![CDATA[Ne t’endors pas.<BR/>Accélère le rythme.]]></item>
+	<item key="ronaldo_squats_perfect"><![CDATA["PARFAIT !"]]></item>
+	<item key="ronaldo_squats_perfect_fact"><![CDATA[Recommence 20 fois lentement.<BR/>3 séries.]]></item>
+	<item key="ronaldo_squats_fast"><![CDATA["ON SE CALME ... ON N'EST PAS EN TRAIN DE FAIRE DE LA DANSE !"]]></item>
+	<item key="ronaldo_squats_fast_fact"><![CDATA[Ralentis.<br/>Tiens-toi droit.]]></item>
+	
+	<item key="ronaldo_squats_btn_slow"><![CDATA[1X – Statique]]></item>
+	<item key="ronaldo_squats_btn_perfect"><![CDATA[20X – Lent]]></item>
+	<item key="ronaldo_squats_btn_fast"><![CDATA[100X – Rapide]]></item>
+	
+	<item key="ronaldo_score_head_before"><![CDATA[TU ES RONALDO À]]></item>
+	<item key="ronaldo_score_head_after"><![CDATA[]]></item>
+	<item key="ronaldo_score_subhead_1"><![CDATA[POUR JOUER COMME CR7, IL FAUT T'ENTRAÎNER COMME CR7.]]></item>
+	<item key="ronaldo_score_subhead_2"><![CDATA[TU N'AS PAS ENCORE ATTEINT LE NIVEAU DE CR7.]]></item>
+	<item key="ronaldo_score_subhead_3"><![CDATA[TU AS REJOINT LE MAÎTRE. CONTINUE À TRAVAILLER.]]></item>
+	<item key="ronaldo_score_subhead_4"><![CDATA[N’EN FAIS PAS TROP. TROUVE LE BON ÉQUILIBRE.]]></item>
+	<item key="ronaldo_score_subhead_5"><![CDATA[N’EN FAIS PAS TROP. TROUVE LE BON ÉQUILIBRE.]]></item>
+	<item key="ronaldo_score_subhead_6"><![CDATA[POSE LES POIDS. N'OUBLIE PAS LE BALLON.]]></item>
+	
+	<item key="ronaldo_well_done"><![CDATA["Bien joué!"]]></item>
+	<item key="ronaldo_download_prompt"><![CDATA[Pourquoi ne pas essayer l'entraînement tout entier.]]></item>
+
+	<item key="ronaldo_exit"><![CDATA[RETOUR À LA VIDÉO]]></item>
+	<item key="ronaldo_download"><![CDATA[TÉLÉCHARGER LE PDF]]></item>
+	<item key="ronaldo_restart"><![CDATA[RÉESSAYE]]></item> 
+	<!-- ronaldo MISSING COPY-->
+	<item key="ronaldo_exercise_subhead_chinups"><![CDATA[JOUE DES COUDES POUR PASSER LES DÉFENSEURS AVEC TON PHYSIQUE.]]></item>
+	<item key="ronaldo_exercise_subhead_twists"><![CDATA[TRAVAILLE TES TABLETTES. POUR LE JEU (ET POUR LES FILLES).]]></item>
+	<item key="ronaldo_exercise_subhead_squats"><![CDATA[RENFORCE TES JAMBES. AMÉLIORE TA FOULÉE.]]></item> 
+	
+	<!-- psych test-->
+	<item key="psych_test_instructions_title"><![CDATA[BIENVENUE DANS L’HÉMISPHÈRE FOOTBALL DE TON CERVEAU]]></item>
+	<item key="psych_test_instructions_content"><![CDATA[POUR TRIOMPHER, TON ESPRIT DOIT ÊTRE AUSSI AGILE QUE TES PIEDS.<br/><br/>RÉPONDS À AUTANT DE QUESTIONS QUE POSSIBLE.]]></item>
+	<item key="psych_test_instructions_button"><![CDATA[COMMENCER]]></item>
+	
+	<item key="psych_test_question_round_1_title"><![CDATA[1ER TOUR: CONNAÎTRE TON JEU]]></item>
+	<item key="psych_test_question_round_2_title"><![CDATA[2E TOUR: CONNAÎTRE TON ADVERSAIRE]]></item>
+	
+	<item key="psych_test_question_1_title"><![CDATA[QUE RECHERCHE PEP AVANT TOUT CHEZ UN JEUNE JOUEUR ?]]></item>
+	<item key="psych_test_question_1_answer_1"><![CDATA[UN CERVEAU]]></item>
+	<item key="psych_test_question_1_answer_2"><![CDATA[DES MUSCLES]]></item>
+	<item key="psych_test_question_1_answer_3"><![CDATA[UNE COUPE DE CHEVEUX]]></item>
+	
+	<item key="psych_test_question_2_title"><![CDATA[QUE PEUX-TU METTRE DANS TON BAIN POUR FACILITER LA RÉCUPÉRATION APRÈS UN MATCH ?]]></item>
+	<item key="psych_test_question_2_answer_1"><![CDATA[UN CANARD EN PLASTIQUE]]></item>
+	<item key="psych_test_question_2_answer_2"><![CDATA[TA PETITE AMIE]]></item>
+	<item key="psych_test_question_2_answer_3"><![CDATA[DE LA GLACE]]></item>
+	
+	<item key="psych_test_question_3_title"><![CDATA[QUEL ALIMENT APPORTE LE PLUS D'ÉNERGIE AVANT UN MATCH ?]]></item>
+	<item key="psych_test_question_3_answer_1"><![CDATA[DES PÂTES]]></item>
+	<item key="psych_test_question_3_answer_2"><![CDATA[UN STEAK]]></item>
+	<item key="psych_test_question_3_answer_3"><![CDATA[UN GÂTEAU]]></item>
+	
+	<item key="psych_test_question_4_title"><![CDATA[LEQUEL DE CES ÉQUIPEMENTS REND LES TACLES GLISSANTS MOINS DOULOUREUX ?]]></item>
+	<item key="psych_test_question_4_answer_1"><![CDATA[UN SHORT PRO COMBAT]]></item>
+	<item key="psych_test_question_4_answer_2"><![CDATA[UNE ARMURE]]></item>
+	<item key="psych_test_question_4_answer_3"><![CDATA[UN CASQUE]]></item>
+
+	<item key="psych_test_question_5_title"><![CDATA[SUR LEQUEL DE CES ÉQUIPEMENTS PEUX-TU COURIR POUR AMÉLIORER TA STABILITÉ ?]]></item>
+	<item key="psych_test_question_5_answer_1"><![CDATA[UN TRAMPOLINE]]></item>
+	<item key="psych_test_question_5_answer_2"><![CDATA[UNE CORDE TENDUE]]></item>
+	<item key="psych_test_question_5_answer_3"><![CDATA[UN TAPIS DE COURSE]]></item>
+	
+	<item key="psych_test_question_6_title"><![CDATA[POUR DEVENIR PRO, C'EST BIEN DE JOUER PLUS SOUVENT...]]></item>
+	<item key="psych_test_question_6_answer_1"><![CDATA[DU SAXOPHONE]]></item>
+	<item key="psych_test_question_6_answer_2"><![CDATA[AUX JEUX VIDÉO]]></item>
+	<item key="psych_test_question_6_answer_3"><![CDATA[DES MATCHS EN 5 CONTRE 5]]></item>
+	
+	<item key="psych_test_question_7_title"><![CDATA[QUEL VOLUME D'EAU EST-IL CONSEILLÉ DE BOIRE AVANT UN MATCH ?]]></item>
+	<item key="psych_test_question_7_answer_1"><![CDATA[UNE TASSE]]></item>
+	<item key="psych_test_question_7_answer_2"><![CDATA[UN LITRE]]></item>
+	<item key="psych_test_question_7_answer_3"><![CDATA[DES LITRES ET DES LITRES]]></item>
+	
+	<item key="psych_test_question_8_title"><![CDATA[AVEC LAQUELLE DE CES ÉQUIPES LE VAINQUEUR DE "THE CHANCE" S'ENTRAÎNERA-T-IL ?]]></item>
+	<item key="psych_test_question_8_answer_2"><![CDATA[JUVENTUS]]></item>
+	<item key="psych_test_question_8_answer_1"><![CDATA[MANCHESTER UNITED]]></item>
+	<item key="psych_test_question_8_answer_3"><![CDATA[USA]]></item>
+	
+	<item key="psych_test_question_9_title"><![CDATA[QU'EST-CE QUI PEUT T'AIDER À ÊTRE PLUS EXPLOSIF SUR 5 MÈTRES ?]]></item>
+	<item key="psych_test_question_9_answer_1"><![CDATA[DES SQUATS]]></item>
+	<item key="psych_test_question_9_answer_2"><![CDATA[UN JET TURBO]]></item>
+	<item key="psych_test_question_9_answer_3"><![CDATA[LA NATATION]]></item>
+	
+	<item key="psych_test_question_10_title"><![CDATA[UNE BONNE RAISON DE DEVENIR PRO ?]]></item>
+	<item key="psych_test_question_10_answer_1"><![CDATA[LA GLOIRE]]></item>
+	<item key="psych_test_question_10_answer_2"><![CDATA[LES TROPHÉES]]></item>
+	<item key="psych_test_question_10_answer_3"><![CDATA[LES VOITURES]]></item>
+	
+	<item key="psych_test_question_11_title"><![CDATA[QUEL EST LE MEILLEUR MOYEN POUR SE DÉBARASSER DE L'ACIDE LACTIQUE LES LENDEMAINS DE MATCH ?]]></item>
+	<item key="psych_test_question_11_answer_1"><![CDATA[CUISINER]]></item>
+	<item key="psych_test_question_11_answer_2"><![CDATA[FAIRE DU VÉLO]]></item>
+	<item key="psych_test_question_11_answer_3"><![CDATA[FAIRE DE LA MUSCULATION]]></item>
+	
+	<item key="psych_test_question_12_title"><![CDATA[QUI A ÉTÉ ÉLU "MEILLEUR JOUEUR DU CHAMPIONNAT DE FRANCE" À SEULEMENT 21 ANS ?]]></item>
+	<item key="psych_test_question_12_answer_1"><![CDATA[SAKHO]]></item>
+	<item key="psych_test_question_12_answer_2"><![CDATA[HAZARD]]></item>
+	<item key="psych_test_question_12_answer_3"><![CDATA[BLANC]]></item>
+	
+	<item key="psych_test_question_13_title"><![CDATA[QUI A CHANGÉ DE VIE EN PASSANT DES CHANTIERS AUX TERRAINS ?]]></item>
+	<item key="psych_test_question_13_answer_1"><![CDATA[VAN DER VAART]]></item>
+	<item key="psych_test_question_13_answer_2"><![CDATA[RIBÉRY]]></item>
+	<item key="psych_test_question_13_answer_3"><![CDATA[NEYMAR]]></item>
+	
+	<item key="psych_test_question_14_title"><![CDATA[QUI A MARQUÉ À LA PREMIÈRE MINUTE DE SON PREMIER MATCH EN SÉLECTION NATIONALE ?]]></item>
+	<item key="psych_test_question_14_answer_1"><![CDATA[PATO]]></item>
+	<item key="psych_test_question_14_answer_2"><![CDATA[ROONEY]]></item>
+	<item key="psych_test_question_14_answer_3"><![CDATA[PARK]]></item>
+	
+	<item key="psych_test_question_15_title"><![CDATA[QUEL JOUEUR S'EST FAIT TATOUER POUR CÉLÉBRER SA PREMIÈRE SÉLECTION EN ÉQUIPE NATIONALE À 17 ANS ?]]></item>
+	<item key="psych_test_question_15_answer_1"><![CDATA[VAN DER WIEL]]></item>
+	<item key="psych_test_question_15_answer_2"><![CDATA[M'VILA]]></item>
+	<item key="psych_test_question_15_answer_3"><![CDATA[STROOTMAN]]></item>
+	
+	<item key="psych_test_question_16_title"><![CDATA[QUI EST ARRIVÉ AU SOMMET MALGRÉ SON SURNOM "EL FLACO", LE MAIGRE ?]]></item>
+	<item key="psych_test_question_16_answer_1"><![CDATA[WELBECK]]></item>
+	<item key="psych_test_question_16_answer_2"><![CDATA[CUENCA]]></item>
+	<item key="psych_test_question_16_answer_3"><![CDATA[PASTORE]]></item>
+	
+	<item key="psych_test_question_17_title"><![CDATA[QUI A RÉALISÉ LE PLUS DE PASSES DÉCISIVES EN EUROPE LORS DE SA PREMIÈRE SAISON EN LIGA ?]]></item>
+	<item key="psych_test_question_17_answer_1"><![CDATA[ÖZIL]]></item>
+	<item key="psych_test_question_17_answer_2"><![CDATA[MODRIC]]></item>
+	<item key="psych_test_question_17_answer_3"><![CDATA[SÁNCHEZ]]></item>
+	
+	<item key="psych_test_question_18_title"><![CDATA[QUI A PERDU SA PLACE À LA MASIA MAIS FUT RÉINTÉGRÉ À 17 ANS ?]]></item>
+	<item key="psych_test_question_18_answer_1"><![CDATA[CUENCA]]></item>
+	<item key="psych_test_question_18_answer_2"><![CDATA[INIESTA]]></item>
+	<item key="psych_test_question_18_answer_3"><![CDATA[WILSHERE]]></item>
+	
+	<item key="psych_test_question_19_title"><![CDATA[QUI A ATTEINT LES SOMMETS MALGRÉ SA TAILLE SOI-DISANT TROP PETITE ?]]></item>
+	<item key="psych_test_question_19_answer_1"><![CDATA[PIQUÉ]]></item>
+	<item key="psych_test_question_19_answer_2"><![CDATA[SNEIJDER]]></item>
+	<item key="psych_test_question_19_answer_3"><![CDATA[M’VILA]]></item>
+	
+	<item key="psych_test_question_20_title"><![CDATA[QUI EST DEVENU CAPITAINE D'UNE ÉQUIPE PRESTIGIEUSE À SEULEMENT 17 ANS ?]]></item>
+	<item key="psych_test_question_20_answer_1"><![CDATA[SAKHO]]></item>
+	<item key="psych_test_question_20_answer_2"><![CDATA[MALOUDA]]></item>
+	<item key="psych_test_question_20_answer_3"><![CDATA[RIBÉRY]]></item>
+	
+	<item key="psych_test_question_21_title"><![CDATA[QUEL JOUEUR A MARQUÉ DEUX BUTS LORS DE SON PREMIER MATCH EN TANT QUE TITULAIRE AVEC L'INTER À 17 ANS ?]]></item>
+	<item key="psych_test_question_21_answer_1"><![CDATA[PATO]]></item>
+	<item key="psych_test_question_21_answer_2"><![CDATA[SNEIJDER]]></item>
+	<item key="psych_test_question_21_answer_3"><![CDATA[BALOTELLI]]></item>
+	
+	<item key="psych_test_question_22_title"><![CDATA[QUI A REMPORTÉ UN CHAMPIONNAT NATIONAL ALORS QU'IL N'ÉTAIT QU'ADOLESCENT ?]]></item>
+	<item key="psych_test_question_22_answer_1"><![CDATA[WILSHERE]]></item>
+	<item key="psych_test_question_22_answer_2"><![CDATA[GÖTZE]]></item>
+	<item key="psych_test_question_22_answer_3"><![CDATA[INIESTA]]></item>
+	
+	<item key="psych_test_question_23_title"><![CDATA[QUEL JOUEUR A ENREGISTRÉ 86% DE RÉUSSITE SUR SES PASSES LA SAISON DERNIÈRE ?]]></item>
+	<item key="psych_test_question_23_answer_1"><![CDATA[LEWANDOWSKI]]></item>
+	<item key="psych_test_question_23_answer_2"><![CDATA[MODRIC]]></item>
+	<item key="psych_test_question_23_answer_3"><![CDATA[PEDRO]]></item>
+
+	<item key="psych_test_fulltime"><![CDATA[Fin du temps réglementaire!]]></item>
+	<item key="psych_test_calculating"><![CDATA[CALCUL DU QI EN COURS...]]></item>
+	
+	<item key="psych_test_processing"><![CDATA[TRAITEMENT...]]></item>
+	<item key="psych_test_score"><![CDATA[QI FOOTBALLISTIQUE:]]></item>
+	<item key="psych_test_exit"><![CDATA[RETOUR À LA VIDÉO]]></item>
+	<item key="psych_test_play_again"><![CDATA[REJOUER]]></item>
+	<item key="psych_test_play_again_alt"><![CDATA[RÉESSAYER]]></item> 
+	
+	<!-- barber shop -->
+	<item key="barber_shop_exit"><![CDATA[RETOUR À LA VIDÉO]]></item>
+	<item key="barber_shop_get_your_style"><![CDATA[CHOISIS TON STYLE]]></item> 
+	
+	<!-- better world -->
+	<item key="better_world_copy"><![CDATA[COMMENT UNE BOUTEILLE EN PLASTIQUE DEVIENT-ELLE LE MAILLOT DE FOOTBALL LE PLUS ÉLABORÉ DE LA PLANÈTE ?]]></item>
+	<item key="better_world_cta"><![CDATA[EN SAVOIR PLUS]]></item>
+	<item key="better_world_exit"><![CDATA[RETOUR À LA VIDÉO]]></item> 
+	
+	<!-- the chance -->
+	<item key="the_chance_cta"><![CDATA[EN SAVOIR PLUS]]></item>
+	<item key="the_chance_exit"><![CDATA[RETOUR À LA VIDÉO]]></item> 
+	
+	<!-- --> <!-- fuel -->
+	<item key="fuel_copy_1"><![CDATA[LIFE IS<br/>A SPORT.]]></item>
+	<item key="fuel_copy_2"><![CDATA[MAKE<br/>IT COUNT.]]></item>
+ 	<item key="fuel_copy_small"><![CDATA[NIKE+ FUELBAND<br/>MESUREZ VOTRE ACTIVITÉ<br/>PHYSIQUE POUR MIEUX<BR/>VOUS CONNAÎTRE...<br/>ET EN FAIRE PLUS]]></item>
+	<item key="fuel_cta"><![CDATA[EN SAVOIR PLUS]]></item>
+	<item key="fuel_exit"><![CDATA[RETOUR À LA VIDÉO]]></item> 
+	
+	<!-- Sega -->
+	<item key="sega_intro"><![CDATA[TOUJOURS PLUS LOIN, TOUJOURS PLUS VITE – Mercurial Vapor VIII]]></item>
+	<item key="sega_start"><![CDATA[BARRE D'ESPACE\n POUR COMMENCER]]></item>
+	<item key="sega_tutorial0"><![CDATA[APPUIE SUR LA BARRE D'ESPACE POUR SAUTER]]></item>
+	<item key="sega_tutorial1"><![CDATA[APPUIE SUR LA BARRE D'ESPACE EN PLEIN \nAIR POUR FAIRE UN DOUBLE SAUT]]></item>
+	<item key="sega_tutorial2"><![CDATA[SAUTE SUR TON ADVERSAIRE POUR LE VAINCRE]]></item>
+	<item key="sega_tutorial3"><![CDATA[FRAPPE DANS LE BALLON POUR REMPORTER\n 10 ANNEAUX DE BONUS]]></item>
+	<item key="sega_tutorial4"><![CDATA[SI TU T'ÉCRASES SUR TES ENNEMIS OU TOMBES\n SUR LES PICS, TU PERDRAS TES ANNEAUX]]></item>
+	<item key="sega_tutorial5"><![CDATA[SI TU ES BLESSÉ SANS AVOIR OBTENU D'ANNEAUX\n OU SI TU TOMBES DANS UN TROU, C'EST TERMINÉ POUR TOI]]></item>
+	<item key="sega_tutorial6"><![CDATA[COURS LE PLUS LOIN POSSIBLE ET MESURE-TOI\n À TES AMIS POUR OBTENIR LE MEILLEUR SCORE]]></item>
+	<item key="sega_gameover"><![CDATA[GAME OVER]]></item>
+	<item key="sega_score"><![CDATA[SCORE]]></item>
+	<item key="sega_time"><![CDATA[TEMPS]]></item>
+	<item key="sega_rings"><![CDATA[ANNEAUX]]></item>
+	<item key="sega_opposition"><![CDATA[ADVERSAIRE]]></item>
+	<item key="sega_retry"><![CDATA[REJOUER]]></item>
+	<item key="sega_exit_result"><![CDATA[RETOUR À LA VIDÉO]]></item> 
+	
+	<!-- end -->
+	<item key="end_some_start"><![CDATA[TU AS TROUVÉ ]]></item>	
+	<item key="end_some_end_single"><![CDATA[ DES 9 CONTENU CACHÉ<br/>FAIS PREUVE DE VOLONTÉ<br/>CONTINUE À CHERCHER]]></item>
+	<item key="end_some_end_plural"><![CDATA[ DES 9 CONTENUS CACHÉS<br/>FAIS PREUVE DE VOLONTÉ<br/>CONTINUE À CHERCHER]]></item>
+	<item key="end_all"><![CDATA[BIEN JOUÉ<br/>TU AS TROUVÉ TOUS LES CONTENUS CACHÉS<br/>MAINTENANT, DÉMONTRE LA MÊME ENVIE SUR LE TERRAIN]]></item>
+	<item key="end_share_cta"><![CDATA[PARTAGER]]></item>
+	<item key="end_share_fb"><![CDATA[FACEBOOK]]></item>
+	<item key="end_share_twitter"><![CDATA[TWITTER]]></item>
+	<item key="end_play_again"><![CDATA[LIRE À NOUVEAU]]></item>
+	
+	<item key="end_copy_link"><![CDATA[COPIER LE LIEN]]></item>
+	<item key="end_link_copied"><![CDATA[LIEN COPIÉ]]></item> 
+	
+	<!-- Loader -->
+	<item key="loader_1"><![CDATA[LA PROCHAINE GÉNÉRATION EST EN MARCHE]]></item>
+	<item key="loader_2"><![CDATA[NEYMAR, M'VILA, GÖTZE]]></item>
+	<item key="loader_3"><![CDATA[SUIVIE PAR DES MILLIERS D'AUTRES JOUEURS]]></item>
+	<item key="loader_4"><![CDATA[PRÊTS À SAISIR LEUR CHANCE]]></item>
+	<item key="loader_5"><![CDATA[REGARDE CE QU'IL FAUT ÊTRE PRÊT À DONNER POUR POUVOIR Y ARRIVER]]></item>
+	<item key="loader_6"><![CDATA[TROUVE LES CONTENUS CACHÉS DANS LA VIDÉO]]></item>
+	<item key="loader_7"><![CDATA[VISITE LE CENTRE DE FORMATION DU BARÇA AVEC PEP]]></item>
+	<item key="loader_8"><![CDATA[SUIS L'ENTRAÎNEMENT DE RONALDO]]></item>
+	<item key="loader_9"><![CDATA[AFFIRME TON STYLE DANS LE NIKE BARBERSHOP]]></item>
+	<item key="loader_10"><![CDATA[TESTE TES CONNAISSANCES EN FOOTBALL]]></item>
+	<item key="loader_11"><![CDATA[CHOISIS TON ARME DANS LA BOOTROOM]]></item>
+	<item key="loader_12"><![CDATA[JOUE AVEC SONIC ET LA MERCURIAL VAPOR]]></item>
+	<item key="loader_13"><![CDATA[MONTRE-NOUS TA DÉTERMINATION]]></item> 
+	
+	<!-- Language selector -->
+	<item key="localeSelectorHeader"><![CDATA[LE SITE SERA AUTOMATIQUEMENT RECHARGÉ SI TU CHANGES LA LANGUE]]></item>
+
+</xml>
