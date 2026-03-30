@@ -1,0 +1,740 @@
+<xml>
+<!-- sharing -->
+<item key="moduleSharePanel"></item>
+<item key="copyClipboardNotification">COPIADO</item>
+<item key="overlayResumeLabel">Continuar</item>
+<!-- sharing global -->
+<item key="shareGlobalTitle">NIKE FUTEBOL. MINHA HORA É AGORA</item>
+<item key="shareGlobalDescription">
+Entre numa excursão com Pep Guardiola, faça o treino do CR7 e mude o visual na Barbearia da Nike.
+</item>
+<item key="shareGlobalCaptionText">
+Encontre os segredos no filme e esteja pronto para agir.
+</item>
+<item key="shareGlobalTwitter">
+Faça um tour Pep Guardiola. Treine com CR7. Mude o visual na Barbearia Nike. Ache os segredos no filme:
+</item>
+<!-- sharing score -->
+<item key="shareScoreTitle">COMPARTILHAR PONTUAÇÃO</item>
+<item key="shareScoreDescription_start">Prepare-se para ir mais fundo. Encontrei </item>
+<item key="shareScoreDescription_end">
+de 9 túneis escondidos no filme de Nike Futebol. Quantos você pode encontrar?
+</item>
+<item key="shareScoreDescription_found1_start">Prepare-se para ir mais fundo. Encontrei </item>
+<item key="shareScoreDescription_found1_end">
+de 9 túneis escondidos no filme de Nike Futebol. Quantos você pode encontrar?
+</item>
+<item key="shareScoreCaptionText">Quantos você consegue encontrar?</item>
+<item key="shareScoreTwitter_start">Prepare-se para ir mais fundo. Encontrei </item>
+<item key="shareScoreTwitter_end">
+de 9 túneis escondidos no filme da Nike, Minha Hora é Agora. Quantos você pode encontrar?
+</item>
+<item key="shareScoreTwitter_found1_start">Prepare-se para ir mais fundo. Encontrei </item>
+<item key="shareScoreTwitter_found1_end">
+de 9 túneis escondidos no filme da Nike, Minha Hora é Agora. Quantos você pode encontrar?
+</item>
+<!-- sharing pep -->
+<item key="sharePepPrompt">COMPARTILHAR TOUR DO PEP</item>
+<item key="sharePepTitle">NIKE FUTEBOL. MINHA HORA É AGORA</item>
+<item key="sharePepDescription">
+Pep Guardiola foi meu guia no Centro de Treinamento do Barça. Veja o que você precisa para entrar no clube.
+</item>
+<item key="sharePepCaptionText">Encontre o Pep Guardiola no filme e faça o tour.</item>
+<item key="sharePepTwitter">
+Pep Guardiola me mostrou o Centro de Treinamento do Barça, o La Masia. Encontre o Pep no filme para fazer o tour.
+</item>
+<!-- sharing ronaldo -->
+<item key="shareRonaldoPrompt">COMPARTILHAR CR7</item>
+<item key="shareRonaldoTitle">NIKE FUTEBOL. MINHA HORA É AGORA</item>
+<item key="shareRonaldoDescription_start">MEU NOME É </item>
+<item key="shareRonaldoDescription_end">% RONALDO.</item>
+<item key="shareRonaldoCaptionText">
+Como você se sai? Ache Cristiano Ronaldo no filme e faça o Treino do CR7.
+</item>
+<item key="shareRonaldoTwitter_start">MEU NOME É </item>
+<item key="shareRonaldoTwitter_end">
+% RONALDO. Como você se sai? Ache Cristiano Ronaldo no filme e faça o Treino do CR7.
+</item>
+<!-- sharing kitwall -->
+<item key="shareKitWallPrompt">COMPARTILHAR O VESTIÁRIO</item>
+<item key="shareKitWallTitle">NIKE FUTEBOL. MINHA HORA É AGORA</item>
+<item key="shareKitWallDescription">
+Explore o vestiário para conferir a última coleção de Nike Futebol em primeiríssima mão. Procure os túneis escondidos no filme.
+</item>
+<item key="shareKitWallCaptionText">Esteja pronto para agir.</item>
+<item key="shareKitWallTwitter">
+Vasculhe o vestiário do filme para conferir a última coleção de Nike Futebol em primeiríssima mão.
+</item>
+<!-- sharing psych test -->
+<item key="sharePsychTestPrompt">COMPARTILHAR QI FUTEBOLÍSTICO</item>
+<item key="sharePsychTestTitle">NIKE FUTEBOL. MINHA HORA É AGORA</item>
+<item key="sharePsychTestDescription_start">O meu QI futebolístico é </item>
+<item key="sharePsychTestDescription_end">. Vamos ver se você é esperto mesmo.</item>
+<item key="sharePsychTestCaptionText">
+Encontre Laurent Blanc no filme e teste seus conhecimentos sobre futebol.
+</item>
+<item key="sharePsychTestTwitter_start">O meu QI futebolístico é </item>
+<item key="sharePsychTestTwitter_end">
+. Encontre Laurent Blanc no filme e teste seus conhecimentos sobre futebol.
+</item>
+<!-- sharing barbershop -->
+<item key="shareBarbershopPrompt">COMPARTILHAR A BARBEARIA NIKE</item>
+<item key="shareBarbershopTitle">NIKE FUTEBOL. MINHA HORA É AGORA</item>
+<item key="shareBarbershopDescription">
+Tem estilo? Encontre o retrato do Ronaldo no filme e escolha seu corte de cabelo na Barbearia Nike.
+</item>
+<item key="shareBarbershopCaptionText">
+Procure os túneis escondidos no filme. Esteja pronto para agir.
+</item>
+<item key="shareBarbershopTwitter">
+Tem estilo? Encontre o retrato do Ronaldo no filme e escolha seu corte de cabelo na Barbearia Nike.
+</item>
+<!-- sharing sega -->
+<item key="shareSegaPrompt">COMPARTILHAR SONIC X VAPOR</item>
+<item key="shareSegaTitle">NIKE FUTEBOL. MINHA HORA É AGORA</item>
+<item key="shareSegaDescription_start">Você se acha rápido? Acabei de marcar </item>
+<item key="shareSegaDescription_end"> no Sonic X Vapor. Quero ver você bater essa.</item>
+<item key="shareSegaCaptionText">Encontre a chuteira Mercurial no filme para jogar.</item>
+<item key="shareSegaTwitter_start">Você se acha rápido? Acabei de marcar </item>
+<item key="shareSegaTwitter_end">
+no Sonic X Vapor. Encontre a chuteira Mercurial no filme para jogar.
+</item>
+<!-- controls -->
+<item key="qualityLabelLow">360p</item>
+<item key="qualityLabelMid">540p</item>
+<item key="qualityLabelHigh">720p</item>
+<item key="moduleControlExit">FECHAR</item>
+<!-- module tags -->
+<item key="module_tag_pep">TOUR DO PEP GUARDIOLA</item>
+<item key="module_tag_ronaldo">TREINO DO CR7</item>
+<item key="module_tag_psychtest">QI FUTEBOLÍSTICO</item>
+<item key="module_tag_kitwall">VESTIÁRIO</item>
+<item key="module_tag_thechance">A CHANCE</item>
+<item key="module_tag_betterworld">NIKE BETTER WORLD</item>
+<item key="module_tag_barbershop">BARBEARIA NIKE</item>
+<item key="module_tag_fuelband">FUELBAND</item>
+<item key="module_tag_sega">SONIC X VAPOR</item>
+<!-- player profiles -->
+<item key="player_profile_dob">Data de nascimento</item>
+<item key="player_profile_social_before_name">SEGUIR</item>
+<item key="vanderwiel_firstname">GREGORY</item>
+<item key="vanderwiel_surname">VAN DER WIEL</item>
+<item key="vanderwiel_number">2</item>
+<item key="vanderwiel_dob">03/02/1988</item>
+<item key="vanderwiel_story">
+"QUANDO MEU CLUBE NÃO PÔDE ME OFERECER UM CONTRATO PROFISSIONAL EU ASSINEI COMO AMADOR SÓ PARA PROVAR QUE EU ERA CAPAZ."
+</item>
+<item key="sneijder_firstname">WESLEY</item>
+<item key="sneijder_surname">SNEIJDER</item>
+<item key="sneijder_number">10</item>
+<item key="sneijder_dob">09/06/1984</item>
+<item key="sneijder_story">
+"COM 12 ANOS DE IDADE, UM TÉCNICO ME DISSE QUE EU ERA MUITO NOVO PARA ISSO. COM 14 ESCUTEI ISSO DE NOVO. E COM 19 ANOS EU FIZ MINHA ESTREIA NA HOLANDA."
+</item>
+<item key="lloris_firstname">HUGO</item>
+<item key="lloris_surname">LLORIS</item>
+<item key="lloris_number">1</item>
+<item key="lloris_dob">26/12/1986</item>
+<item key="lloris_story">
+"É RARO O GOLEIRO SER O CAPITÃO DA SELEÇÃO, MAS VOCÊ TEM QUE ACREDITAR QUE DÁ PARA LIDERAR DE QUALQUER LUGAR."
+</item>
+<item key="strootman_firstname">KEVIN</item>
+<item key="strootman_surname">STROOTMAN</item>
+<item key="strootman_number">8</item>
+<item key="strootman_dob">13/02/1990</item>
+<item key="strootman_story">
+"EU JOGUEI NA FRENTE DE 6.000 PESSOAS EM UMA TEMPORADA E PARA 50.000 PESSOAS NA PRÓXIMA. ESQUEÇA A PRESSÃO. VOCÊ TEM QUE JOGAR O SEU JOGO, SEMPRE."
+</item>
+<item key="vandervaart_firstname">RAFAEL</item>
+<item key="vandervaart_surname">VAN DER VAART</item>
+<item key="vandervaart_number">11</item>
+<item key="vandervaart_dob">11/02/1983</item>
+<item key="vandervaart_story">
+"QUANDO EU ERA JUVENIL, EU QUERIA SER PROFISSIONAL. QUANDO EU ERA PROFISSIONAL, EU QUERIA SER INTERNACIONAL. VOCÊ TEM QUE SER IMPACIENTE PARA QUERER MAIS."
+</item>
+<item key="sakho_firstname">MAMADOU</item>
+<item key="sakho_surname">SAKHO</item>
+<item key="sakho_number">3</item>
+<item key="sakho_dob">13/02/1990</item>
+<item key="sakho_story">
+"O PSG ME OFERECEU A FAIXA DE CAPITÃO AOS 17 ANOS DE IDADE. O CAPITÃO MAIS NOVO NA HISTÓRIA DO CLUBE. EU NÃO FIQUEI COM MEDO. EU DISSE: 'EU ACEITO, É CLARO'."
+</item>
+<item key="mvila_firstname">YANN</item>
+<item key="mvila_surname">M'VILA</item>
+<item key="mvila_number">17</item>
+<item key="mvila_dob">29/06/1990</item>
+<item key="mvila_story">
+"EU TINHA 15 ANOS DE IDADE. NÃO SABIA QUE HAVIA UM OLHEIRO ASSISTINDO, EU SÓ JOGUEI COMO SEMPRE JOGAVA. E FOI ESSA PERFORMANCE QUE ME COLOCOU NA ACADEMIA."
+</item>
+<item key="ozil_firstname">MESUT</item>
+<item key="ozil_surname">ÖZIL</item>
+<item key="ozil_number">10</item>
+<item key="ozil_dob">15/10/1988</item>
+<item key="ozil_story">
+"ALGUNS TÊM FOME DE BOLA PARA FAZER GOLS. EU TENHO FOME DE BOLA PARA DAR ASSISTÊNCIAS. PARA MIM, É TÃO BONITO QUANTO FINALIZAR."
+</item>
+<item key="gotze_firstname">MARIO</item>
+<item key="gotze_surname">GÖTZE</item>
+<item key="gotze_number">19</item>
+<item key="gotze_dob">03/06/1992</item>
+<item key="gotze_story">
+"FUI CAMPEÃO DA PREMIER ACADEMY LEAGUE COM 18 ANOS. DIZEM QUE É CEDO. MAS EU TREINEI PARA AQUELE MOMENTO DESDE OS 10 ANOS DE IDADE."
+</item>
+<item key="wilshere_firstname">JACK</item>
+<item key="wilshere_surname">WILSHERE</item>
+<item key="wilshere_number">8</item>
+<item key="wilshere_dob">01/01/1992</item>
+<item key="wilshere_story">
+"COM 17 ANOS EU DISSE AO ARSENE QUE ESTAVA PRONTO PARA JOGAR. NÃO IMPORTA O QUE ACONTECE, VOCÊ TEM QUE TER AUTOCONFIANÇA."
+</item>
+<item key="pastore_firstname">JAVIER</item>
+<item key="pastore_surname">PASTORE</item>
+<item key="pastore_number">23</item>
+<item key="pastore_dob">20/06/1989</item>
+<item key="pastore_story">
+"JÁ ME DISSERAM QUE SOU MUITO MAGRO, MUITO LEVE, MUITO 'NORMAL' PARA UM JOGADOR DE FUTEBOL. NÃO DÁ PARA ESCUTAR TODO MUNDO."
+</item>
+<item key="neymar_firstname">NEYMAR</item>
+<item key="neymar_surname">NEYMAR</item>
+<item key="neymar_number">11</item>
+<item key="neymar_dob">05/02/1992</item>
+<item key="neymar_story">
+"SER JOVEM SIGNIFICA QUE NINGUÉM ESPERA QUE VOCÊ SEJA PERFEITO. ISSO TE DÁ CARTA BRANCA PARA EXPERIMENTAR QUALQUER COISA."
+</item>
+<item key="ribery_firstname">FRANCK</item>
+<item key="ribery_surname">RIBÉRY</item>
+<item key="ribery_number">7</item>
+<item key="ribery_dob">07/04/1983</item>
+<item key="ribery_story">
+"UMA VEZ EU DIRIGI A NOITE INTEIRA PARA IR A UMA PENEIRA E JOGUEI DIRETO, SEM DORMIR NADA, PORQUE EU REALMENTE PRECISAVA DAQUELE CONTRATO."
+</item>
+<item key="pirlo_firstname">ANDREA</item>
+<item key="pirlo_surname">PIRLO</item>
+<item key="pirlo_number">21</item>
+<item key="pirlo_dob">19/05/1979</item>
+<item key="pirlo_story">
+"NÃO RENOVEI O CONTRATO NO MEU TIME ANTIGO. ISSO NÃO ME DEIXOU MAL, EU VI COMO UMA OPORTUNIDADE PARA PROVAR ALGO A MIM MESMO."
+</item>
+<item key="turan_firstname">ARDA</item>
+<item key="turan_surname">TURAN</item>
+<item key="turan_number">14</item>
+<item key="turan_dob">30/01/1987</item>
+<item key="turan_story">
+"EM GRANDES PARTIDAS EU TENTO IMAGINAR QUE ESTOU DE NOVO JOGANDO FUTEBOL NA RUA COM OS AMIGOS. ISSO ME AJUDA A JOGAR MAIS COM O INSTINTO."
+</item>
+<item key="arshavin_firstname">ANDREI</item>
+<item key="arshavin_surname">ARSHAVIN</item>
+<item key="arshavin_number">10</item>
+<item key="arshavin_dob">29/05/1981</item>
+<item key="arshavin_story">
+"NA TEMPORADA DE ESTREIA EU JOGUEI EM 5 POSIÇÕES DIFERENTES. EU NÃO LIGAVA, SÓ QUERIA ESTAR ALI JOGANDO."
+</item>
+<item key="lewandowski_firstname">ROBERT</item>
+<item key="lewandowski_surname">LEWANDOWSKI</item>
+<item key="lewandowski_number">9</item>
+<item key="lewandowski_dob">21/08/1988</item>
+<item key="lewandowski_story">
+"EU MARQUEI UM GOL DE CALCANHAR NA MINHA ESTREIA. EU PRATIQUEI AQUILO UMAS 100 VEZES, ENTÃO NÃO FIQUEI TÃO SURPRESO QUANTO A TORCIDA."
+</item>
+<item key="welbeck_firstname">DANNY</item>
+<item key="welbeck_surname">WELBECK</item>
+<item key="welbeck_number">17</item>
+<item key="welbeck_dob">26/11/1990</item>
+<item key="welbeck_story">
+"SER REJEITADO NO MEU PRIMEIRO CLUBE NÃO ME DESMOTIVOU. ALGUNS MESES DEPOIS ASSINEI COM O MANCHESTER UNITED."
+</item>
+<item key="modric_firstname">LUKA</item>
+<item key="modric_surname">MODRIC</item>
+<item key="modric_number">10</item>
+<item key="modric_dob">09/09/1985</item>
+<item key="modric_story">
+"EU TREINAVA ANTES DO TREINO, DURANTE O TREINO E DEPOIS DO TREINO. EU DEFINI PARA MIM MESMO QUE ERA O QUE EU PRECISAVA FAZER."
+</item>
+<item key="chancekid_firstname">MUSTAPHA</item>
+<item key="chancekid_surname">TALINE</item>
+<item key="chancekid_number">10</item>
+<item key="chancekid_dob">07/08/1989</item>
+<item key="chancekid_story">
+"EU TINHA 21 ANOS DE IDADE QUANDO ASSINEI PELA GRANDE CHANCE. O RESTO DA MINHA EQUIPE ACHAVA QUE EU ERA MUITO VELHO. FICO SÓ IMAGINANDO O QUE ELES ESTÃO FAZENDO AGORA."
+</item>
+<!-- module pause -->
+<item key="module_pause_exit">VOLTAR PARA O FILME</item>
+<!-- kitwall -->
+<item key="exit_tool_tip">VOLTAR PARA O FILME</item>
+<item key="product1_name">UNIFORME DO BRASIL<br/>2012/13</item>
+<item key="product1_detail"></item>
+<item key="product1_button">VEJA A COLEÇÃO</item>
+<item key="product1_URL">
+http://www.nike.com/nikefootball/teams/brazil?locale=pt_BR
+</item>
+<item key="product2_name">UNIFORME<br/>DA FRANÇA<br/>2012/13</item>
+<item key="product2_detail"></item>
+<item key="product2_button">VEJA A COLEÇÃO</item>
+<item key="product2_URL">
+http://www.nike.com/nikefootball/teams/france?locale=pt_BR
+</item>
+<item key="product3_name">UNIFORME<br/>DA HOLANDA<br/>2012/13<br/></item>
+<item key="product3_detail"></item>
+<item key="product3_button">VEJA A COLEÇÃO</item>
+<item key="product3_URL">
+http://www.nike.com/nikefootball/teams/holland?locale=pt_BR
+</item>
+<item key="product4_name">UNIFORME<br/>DE PORTUGAL<br/>2012/13</item>
+<item key="product4_detail"></item>
+<item key="product4_button">VEJA A COLEÇÃO</item>
+<item key="product4_URL">
+http://www.nike.com/nikefootball/teams/portugal?locale=pt_BR
+</item>
+<item key="product5_name">UNIFORME<br/>DOS EUA<br/>2012/13</item>
+<item key="product5_detail"></item>
+<item key="product5_button">VEJA A COLEÇÃO</item>
+<item key="product5_URL">
+http://www.nike.com/nikefootball/teams/nationalkits?locale=pt_BR
+</item>
+<item key="product6_name">FORA DE CAMPO</item>
+<item key="product6_detail"></item>
+<item key="product6_button">SAIBA MAIS</item>
+<item key="product6_URL">
+http://www.nike.com/nikefootball/teams/holland?locale=pt_BR
+</item>
+<item key="product7_name">CAMISETAS<br/>DE TREINO</item>
+<item key="product7_detail"></item>
+<item key="product7_button">SAIBA MAIS</item>
+<item key="product7_URL">
+http://inside.nike.com/blogs/nikefootball-pt_BR/2011/10/17/nike-elite-series
+</item>
+<item key="product8_name">NIKE PRO<br/>COMBAT</item>
+<item key="product8_detail"></item>
+<item key="product8_button">SAIBA MAIS</item>
+<item key="product8_URL">
+http://www.nike.com/nikefootball/bootroom/nikepro/base-layer-clothing?locale=pt_BR
+</item>
+<item key="product9_name">NIKE PRO<br/>COMBAT</item>
+<item key="product9_detail"></item>
+<item key="product9_button">SAIBA MAIS</item>
+<item key="product9_URL">
+http://www.nike.com/nikefootball/bootroom/nikepro/base-layer-clothing?locale=pt_BR
+</item>
+<item key="product10_name">MERCURIAL</item>
+<item key="product10_detail">VELOCIDADE EXPLOSIVA</item>
+<item key="product10_button">SAIBA MAIS</item>
+<item key="product10_URL">
+http://www.nike.com/nikefootball/bootroom/boots/mercurial?locale=pt_BR
+</item>
+<item key="product11_name">CTR360</item>
+<item key="product11_detail">CONTROLE TOTAL</item>
+<item key="product11_button">SAIBA MAIS</item>
+<item key="product11_URL">
+http://www.nike.com/nikefootball/bootroom/boots/ctr360?locale=pt_BR
+</item>
+<item key="product12_name">TIEMPO</item>
+<item key="product12_detail">CLASSE ABSOLUTA</item>
+<item key="product12_button">SAIBA MAIS</item>
+<item key="product12_URL">
+http://www.nike.com/nikefootball/bootroom/boots/tiempo?locale=pt_BR
+</item>
+<item key="product13_name">T90</item>
+<item key="product13_detail">ATAQUE MORTAL</item>
+<item key="product13_button">SAIBA MAIS</item>
+<item key="product13_URL">
+http://www.nike.com/nikefootball/bootroom/boots/t90?locale=pt_BR
+</item>
+<item key="product14_name">AIR MAX<br/>90 iD</item>
+<item key="product14_detail"></item>
+<item key="product14_button">SAIBA MAIS</item>
+<item key="product14_URL">
+http://www.nike.com/pt_br/sportswear/stories/blogs/nike-do-seu-jeito
+</item>
+<item key="product15_name">CORTEZ</item>
+<item key="product15_detail">CALÇADO MASCULINO</item>
+<item key="product15_button">SAIBA MAIS</item>
+<item key="product15_URL">
+http://www.nike.com/pt_br/sportswear/men/product?tags=shoes
+</item>
+<item key="product16_name">TENNIS<br/>CLASSIC</item>
+<item key="product16_detail"></item>
+<item key="product16_button">SAIBA MAIS</item>
+<item key="product16_URL">
+http://www.nike.com/pt_br/sportswear/men/product?tags=shoes
+</item>
+<item key="product17_name">STREET<br/>GATO</item>
+<item key="product17_detail"></item>
+<item key="product17_button">SAIBA MAIS</item>
+<item key="product17_URL">
+http://www.nike.com/pt_br/sportswear/men/product?tags=shoes
+</item>
+<item key="product18_name">STREET<br/>GATO</item>
+<item key="product18_detail"></item>
+<item key="product18_button">SAIBA MAIS</item>
+<item key="product18_URL">
+http://www.nike.com/pt_br/sportswear/men/product?tags=shoes
+</item>
+<item key="product19_name">CALÇAS<br/>TERRAIN</item>
+<item key="product19_detail"></item>
+<item key="product19_button">SAIBA MAIS</item>
+<item key="product19_URL">http://www.nike.com/pt_br/sportswear/men</item>
+<item key="product20_name">CALÇAS<br/>TERRAIN</item>
+<item key="product20_detail"></item>
+<item key="product20_button">SAIBA MAIS</item>
+<item key="product20_URL">http://www.nike.com/pt_br/sportswear/men</item>
+<item key="product21_name">CAMISETA<br/>FUTURA</item>
+<item key="product21_detail"></item>
+<item key="product21_button">SAIBA MAIS</item>
+<item key="product21_URL">
+http://www.nike.com/nikefootball/teams/holland?locale=pt_BR
+</item>
+<item key="product22_name">GS POLO</item>
+<item key="product22_detail"></item>
+<item key="product22_button">SAIBA MAIS</item>
+<item key="product22_URL">
+http://www.nike.com/pt_br/sportswear/men/nike-grand-slam-pique-mens-polo-362173
+</item>
+<item key="product23_name">BOLA NIKE<br/>MAXIM</item>
+<item key="product23_detail"></item>
+<item key="product23_button">SAIBA MAIS</item>
+<item key="product23_URL">
+http://www.nike.com/nikefootball/bootroom/?locale=pt_BR
+</item>
+<item key="product24_name">JAQUETA<br/>TRACK</item>
+<item key="product24_detail"></item>
+<item key="product24_button">SAIBA MAIS</item>
+<item key="product24_URL">http://www.nike.com/pt_br/sportswear/men</item>
+<item key="product25_name">JAQUETA<br/>LEBRON<br/>ANTHEM</item>
+<item key="product25_detail"></item>
+<item key="product25_button">SAIBA MAIS</item>
+<item key="product25_URL">http://www.nike.com/pt_br/sportswear</item>
+<item key="product26_name">JAQUETA<br/>SATURDAY</item>
+<item key="product26_detail"></item>
+<item key="product26_button">SAIBA MAIS</item>
+<item key="product26_URL">http://www.nike.com/pt_br/sportswear/men</item>
+<item key="product27_name">LEBRON 9</item>
+<item key="product27_detail"></item>
+<item key="product27_button">SAIBA MAIS</item>
+<item key="product27_URL">http://www.nike.com/pt_br/sportswear</item>
+<item key="product28_name">BOLSA<br/>ELITE<br/>DUFFEL</item>
+<item key="product28_detail"></item>
+<item key="product28_button">SAIBA MAIS</item>
+<item key="product28_URL">http://www.nike.com/pt_br/sportswear/men</item>
+<item key="product29_name">GS POLO</item>
+<item key="product29_detail"></item>
+<item key="product29_button">SAIBA MAIS</item>
+<item key="product29_URL">
+http://www.nike.com/pt_br/sportswear/men/nike-grand-slam-pique-mens-polo-362173
+</item>
+<item key="room1_name">CALÇAS NSW</item>
+<item key="room2_name">COLEÇÃO DA SELEÇÃO HOLANDESA</item>
+<item key="room3_name">COLEÇÃO DA SELEÇÃO FRANCESA</item>
+<item key="room4_name">ACESSÓRIOS NSW</item>
+<item key="room5_name">ACESSÓRIOS NSW</item>
+<item key="room6_name">CALÇADOS NSW</item>
+<item key="room7_name">BOLA DE FUTEBOL MAXIM</item>
+<item key="room8_name">MERCURIAL</item>
+<item key="room9_name">NIKE ID</item>
+<item key="room10_name">COLEÇÕES DAS SELEÇÕES</item>
+<item key="room11_name">CALÇADOS NSW</item>
+<item key="room12_name">COLEÇÃO DE TREINO</item>
+<item key="room13_name">COLEÇÃO LEBRON</item>
+<item key="room14_name">ACESSÓRIOS NSW</item>
+<item key="room15_name">CTR360</item>
+<item key="room16_name">TIEMPO</item>
+<item key="room17_name">T90</item>
+<!-- ronaldo -->
+<item key="ronaldo_repetitions">Repetições</item>
+<item key="ronaldo_setPace">ACERTE O RITMO</item>
+<item key="ronaldo_generic_head">TREINO NA ACADEMIA</item>
+<item key="ronaldo_intro_head">TREINO DO C. RONALDO</item>
+<item key="ronaldo_intro_VO_1">"Bem-vindo ao TREINO DO CR7."</item>
+<item key="ronaldo_intro_VO_2">"Para ser goleador é preciso malhar."</item>
+<item key="ronaldo_intro_VO_3">"Vamos começar."</item>
+<item key="ronaldo_intro_label1">TREINO COM INTERVALO</item>
+<item key="ronaldo_intro_label2">GIROS COM A BOLA DE FUTEBOL</item>
+<item key="ronaldo_intro_label3">FLEXÃO ELEVADA</item>
+<item key="ronaldo_intro_label4">BARRA INVERTIDA</item>
+<item key="ronaldo_chinups_head">BARRAS</item>
+<item key="ronaldo_chinups_slow">"VAMOS LÁ, VAMOS LÁ!"</item>
+<item key="ronaldo_chinups_slow_fact">Não fique aí parado<br/>Faça mais repetições</item>
+<item key="ronaldo_chinups_perfect">"PERFEITO!"</item>
+<item key="ronaldo_chinups_perfect_fact">Faça 10 repetições controladas<br/>3 séries</item>
+<item key="ronaldo_chinups_fast">"MAIS DEVAGAR! SEM BALANÇAR!"</item>
+<item key="ronaldo_chinups_fast_fact">Acerte o ritmo<br/>Mantenha as costas eretas</item>
+<item key="ronaldo_chinups_btn_slow">3 Repetições lentas</item>
+<item key="ronaldo_chinups_btn_perfect">10 Repetições controladas</item>
+<item key="ronaldo_chinups_btn_fast">25 Repetições rápidas</item>
+<item key="ronaldo_twists_head">GIROS COM A BOLA DE FUTEBOL</item>
+<item key="ronaldo_twists_slow">"ESTAMOS NO FERIADO, POR ACASO?"</item>
+<item key="ronaldo_twists_slow_fact">Acelera aí<br/>Faça mais repetições</item>
+<item key="ronaldo_twists_perfect">"PERFEITO!"</item>
+<item key="ronaldo_twists_perfect_fact">Faça 20 repetições controladas<br/>3 séries</item>
+<item key="ronaldo_twists_fast">"O MUNDO VAI ACABAR HOJE?"</item>
+<item key="ronaldo_twists_fast_fact">Vá mais devagar<br/>Mantenha os braços retos</item>
+<item key="ronaldo_twists_btn_slow">5 Repetições lentas</item>
+<item key="ronaldo_twists_btn_perfect">20 Repetições controladas</item>
+<item key="ronaldo_twists_btn_fast">100 Repetições rápidas</item>
+<item key="ronaldo_squats_head">AGACHAMENTO</item>
+<item key="ronaldo_squats_slow">"RÁPIDO, MAIS RÁPIDO"</item>
+<item key="ronaldo_squats_slow_fact">Não fique aí parado.<br/>Acelere o ritmo.</item>
+<item key="ronaldo_squats_perfect">"PERFEITO!"</item>
+<item key="ronaldo_squats_perfect_fact">Faça 20 repetições, devagar<br>3 séries</item>
+<item key="ronaldo_squats_fast">"CALMA AÍ, COLEGA... NÃO ESTAMOS NA FÓRMULA 1!"</item>
+<item key="ronaldo_squats_fast_fact">
+Diminua o ritmo.<br/>Fique parado e com a coluna ereta.
+</item>
+<item key="ronaldo_squats_btn_slow">Manter na posição</item>
+<item key="ronaldo_squats_btn_perfect">20 Repetições lentas</item>
+<item key="ronaldo_squats_btn_fast">100 Repetições rápidas</item>
+<item key="ronaldo_score_head_before">VOCÊ É</item>
+<item key="ronaldo_score_head_after">CRISTIANO RONALDO</item>
+<item key="ronaldo_score_subhead_1">
+SE VOCÊ QUER JOGAR COMO O CR7, É MELHOR TREINAR COMO O CR7.
+</item>
+<item key="ronaldo_score_subhead_2">VAMOS LÁ, VOCÊ NÃO CHEGA NEM AOS PÉS DO CR7 AINDA.</item>
+<item key="ronaldo_score_subhead_3">
+VOCÊ DEIXOU CR7 ORGULHOSO. CONDICIONAMENTO PERFEITO.
+</item>
+<item key="ronaldo_score_subhead_4">
+VOCÊ FOI ALÉM! VOCÊ PRECISA TER UM CONDICIONAMENTO MELHOR PARA SER TÃO BOM QUANTO O CR7.
+</item>
+<item key="ronaldo_score_subhead_5">
+VOCÊ FOI ALÉM! VOCÊ PRECISA TER UM CONDICIONAMENTO MELHOR PARA SER TÃO BOM QUANTO O CR7.
+</item>
+<item key="ronaldo_score_subhead_6">
+VAMOS PERDER ESSE PESO AÍ! O CR7 NÃO É ATLETA DE LUTA GRECO-ROMANA, LEMBRA?
+</item>
+<item key="ronaldo_well_done">"Meus parabéns!"</item>
+<item key="ronaldo_download_prompt">Agora vamos tentar o exercício todinho, que tal?</item>
+<item key="ronaldo_exit">VOLTAR PARA O FILME</item>
+<item key="ronaldo_download">FAZER O DOWNLOAD DO PDF</item>
+<item key="ronaldo_restart">TENTAR NOVAMENTE</item>
+<!-- ronaldo MISSING COPY-->
+<item key="ronaldo_exercise_subhead_chinups">
+LIVRE-SE DA MARCAÇÃO COM UM CONDICIONAMENTO MELHOR.
+</item>
+<item key="ronaldo_exercise_subhead_twists">
+DÊ UMA ESCULPIDA NO ABDÔMEN. TUDO PELO FUTEBOL (E PELAS GAROTAS TAMBÉM, É CLARO).
+</item>
+<item key="ronaldo_exercise_subhead_squats">MAIS FORÇA NESSAS PERNAS. MELHORE SUA CORRIDA. </item>
+<!-- psych test-->
+<item key="psych_test_instructions_title">BEM-VINDO AO QI FUTEBOLÍSTICO.</item>
+<item key="psych_test_instructions_content">
+PARA SER UM VERDADEIRO CRÂNIO DAS QUATRO LINHAS VOCÊ<br/>PRECISA SER TÃO RÁPIDO QUANTO AS SUAS PERNAS EM CAMPO.<br/>RESPONDA O MAIOR NÚMERO DE PERGUNTAS POSSÍVEL.
+</item>
+<item key="psych_test_instructions_button">INICIAR</item>
+<item key="psych_test_question_round_1_title">1ª RODADA: CONHEÇA SEU JOGO</item>
+<item key="psych_test_question_round_2_title">2ª RODADA: CONHEÇA SEU ADVERSÁRIO</item>
+<item key="psych_test_question_1_title">
+QUAL É A PRIMEIRA COISA QUE PEP GUARDIOLA PROCURA NUM JOGADOR JOVEM?
+</item>
+<item key="psych_test_question_1_answer_1">INTELIGÊNCIA</item>
+<item key="psych_test_question_1_answer_2">FORÇA</item>
+<item key="psych_test_question_1_answer_3">CORTE DE CABELO</item>
+<item key="psych_test_question_2_title">
+O QUE VOCÊ PODE COLOCAR NA BANHEIRA PARA ACELERAR UM POUCO A SUA RECUPERAÇÃO DEPOIS DO JOGO?
+</item>
+<item key="psych_test_question_2_answer_1">PATINHO DE BORRACHA</item>
+<item key="psych_test_question_2_answer_2">NAMORADA</item>
+<item key="psych_test_question_2_answer_3">GELO</item>
+<item key="psych_test_question_3_title">QUAL A MELHOR REFEIÇÃO PARA O PRÉ-JOGO?</item>
+<item key="psych_test_question_3_answer_1">MASSA</item>
+<item key="psych_test_question_3_answer_2">CARNE</item>
+<item key="psych_test_question_3_answer_3">BOLO</item>
+<item key="psych_test_question_4_title">O QUE ALIVIA UM POUCO NA HORA DE DAR CARRINHOS?</item>
+<item key="psych_test_question_4_answer_1">SHORTS PRO COMBAT</item>
+<item key="psych_test_question_4_answer_2">ARMADURA</item>
+<item key="psych_test_question_4_answer_3">CAPACETE</item>
+<item key="psych_test_question_5_title">
+QUAL DESTES ACESSÓRIOS É BOM PARA MELHORAR O EQUILÍBRIO?
+</item>
+<item key="psych_test_question_5_answer_1">CAMA ELÁSTICA</item>
+<item key="psych_test_question_5_answer_2">CORDA</item>
+<item key="psych_test_question_5_answer_3">ESTEIRA</item>
+<item key="psych_test_question_6_title">PARA VIRAR PROFISSIONAL VOCÊ TEM QUE JOGAR MAIS...</item>
+<item key="psych_test_question_6_answer_1">AMARELINHA</item>
+<item key="psych_test_question_6_answer_2">VIDEO GAMES</item>
+<item key="psych_test_question_6_answer_3">PELADA</item>
+<item key="psych_test_question_7_title">QUANTA ÁGUA VOCÊ TEM QUE BEBER ANTES DO JOGO?</item>
+<item key="psych_test_question_7_answer_1">UMA XÍCARA DE CHÁ</item>
+<item key="psych_test_question_7_answer_2">UM LITRO</item>
+<item key="psych_test_question_7_answer_3">UMA PISCINA CHEIA</item>
+<item key="psych_test_question_8_title">
+COM QUAIS DESTAS EQUIPES OS VENCEDORES DE A CHANCE VÃO TREINAR?
+</item>
+<item key="psych_test_question_8_answer_2">JUVENTUS</item>
+<item key="psych_test_question_8_answer_1">MANCHESTER UNITED</item>
+<item key="psych_test_question_8_answer_3">SELEÇÃO DOS EUA</item>
+<item key="psych_test_question_9_title">
+QUAL DAS OPÇÕES ABAIXO PODE AUMENTAR A SUA EXPLOSÃO NOS PIQUES DE 5 METROS?
+</item>
+<item key="psych_test_question_9_answer_1">AGACHAMENTOS</item>
+<item key="psych_test_question_9_answer_2">JATINHO EXECUTIVO</item>
+<item key="psych_test_question_9_answer_3">NATAÇÃO</item>
+<item key="psych_test_question_10_title">
+QUAL É UM ÓTIMO MOTIVO PARA SE TORNAR PROFISSIONAL?
+</item>
+<item key="psych_test_question_10_answer_1">FAMA</item>
+<item key="psych_test_question_10_answer_2">TROFÉUS</item>
+<item key="psych_test_question_10_answer_3">CARROS</item>
+<item key="psych_test_question_11_title">
+QUAL A MELHOR FORMA DE SE LIVRAR DO ÁCIDO LÁTICO UM DIA DEPOIS DO JOGO?
+</item>
+<item key="psych_test_question_11_answer_1">COZINHAR</item>
+<item key="psych_test_question_11_answer_2">ANDAR DE BICICLETA</item>
+<item key="psych_test_question_11_answer_3">LEVANTAR PESO</item>
+<item key="psych_test_question_12_title">
+QUEM FOI ELEITO O MELHOR JOGADOR DO CAMPEONATO FRANCÊS COM APENAS 21 ANOS DE IDADE?
+</item>
+<item key="psych_test_question_12_answer_1">SAKHO</item>
+<item key="psych_test_question_12_answer_2">HAZARD</item>
+<item key="psych_test_question_12_answer_3">BLANC</item>
+<item key="psych_test_question_13_title">
+QUEM TROCOU A VIDA NO CANTEIRO DE OBRAS PELO GRAMADO?
+</item>
+<item key="psych_test_question_13_answer_1">VAN DER VAART</item>
+<item key="psych_test_question_13_answer_2">RIBÉRY</item>
+<item key="psych_test_question_13_answer_3">NEYMAR</item>
+<item key="psych_test_question_14_title">
+QUEM MARCOU UM GOL NO PRIMEIRO MINUTO DA SUA ESTREIA INTERNACIONAL?
+</item>
+<item key="psych_test_question_14_answer_1">PATO</item>
+<item key="psych_test_question_14_answer_2">ROONEY</item>
+<item key="psych_test_question_14_answer_3">PARK</item>
+<item key="psych_test_question_15_title">
+QUAL JOGADOR MARCOU A SUA ESTREIA AOS 17 ANOS COM UMA TATUAGEM?
+</item>
+<item key="psych_test_question_15_answer_1">VAN DER WIEL</item>
+<item key="psych_test_question_15_answer_2">M'VILA</item>
+<item key="psych_test_question_15_answer_3">STROOTMAN</item>
+<item key="psych_test_question_16_title">
+QUEM CHEGOU AO ESTRELATO MESMO COM O APELIDO DE "EL FLACO" ("MAGRELO")?
+</item>
+<item key="psych_test_question_16_answer_1">WELBECK</item>
+<item key="psych_test_question_16_answer_2">CUENCA</item>
+<item key="psych_test_question_16_answer_3">PASTORE</item>
+<item key="psych_test_question_17_title">
+QUEM DEU MAIS ASSISTÊNCIAS NA EUROPA NA SUA ESTREIA NA PRIMEIRA DIVISÃO DO CAMPEONATO ESPANHOL?
+</item>
+<item key="psych_test_question_17_answer_1">ÖZIL</item>
+<item key="psych_test_question_17_answer_2">MODRIC</item>
+<item key="psych_test_question_17_answer_3">SÁNCHEZ</item>
+<item key="psych_test_question_18_title">
+QUEM PERDEU A POSIÇÃO NO LA MASIA, MAS ASSINOU CONTRATO DE NOVO COM APENAS 17 ANOS?
+</item>
+<item key="psych_test_question_18_answer_1">CUENCA</item>
+<item key="psych_test_question_18_answer_2">INIESTA</item>
+<item key="psych_test_question_18_answer_3">WILSHERE</item>
+<item key="psych_test_question_19_title">
+QUEM SE DEU BEM MESMO OUVINDO QUE ERA MUITO BAIXINHO?
+</item>
+<item key="psych_test_question_19_answer_1">PIQUÉ</item>
+<item key="psych_test_question_19_answer_2">SNEIJDER</item>
+<item key="psych_test_question_19_answer_3">M’VILA</item>
+<item key="psych_test_question_20_title">QUEM FOI CAPITÃO DO SEU CLUBE COM APENAS 17 ANOS?</item>
+<item key="psych_test_question_20_answer_1">SAKHO</item>
+<item key="psych_test_question_20_answer_2">MALOUDA</item>
+<item key="psych_test_question_20_answer_3">RIBÉRY</item>
+<item key="psych_test_question_21_title">
+QUAL JOGADOR MARCOU DOIS GOLS NO SEU PRIMEIRO JOGO INTERNACIONAL INTEIRO COM 17 ANOS DE IDADE?
+</item>
+<item key="psych_test_question_21_answer_1">PATO</item>
+<item key="psych_test_question_21_answer_2">SNEIJDER</item>
+<item key="psych_test_question_21_answer_3">BALOTELLI</item>
+<item key="psych_test_question_22_title">QUEM GANHOU UM TÍTULO DA LIGA AINDA ADOLESCENTE?</item>
+<item key="psych_test_question_22_answer_1">WILSHERE</item>
+<item key="psych_test_question_22_answer_2">GÖTZE</item>
+<item key="psych_test_question_22_answer_3">INIESTA</item>
+<item key="psych_test_question_23_title">
+QUAL JOGADOR TEVE 86% DE PASSES COMPLETOS NA ÚLTIMA TEMPORADA?
+</item>
+<item key="psych_test_question_23_answer_1">LEWANDOWSKI</item>
+<item key="psych_test_question_23_answer_2">MODRIC</item>
+<item key="psych_test_question_23_answer_3">PEDRO</item>
+<item key="psych_test_fulltime">O juiz apita! Fim de jogo!</item>
+<item key="psych_test_calculating">PROCESSANDO SEU QI FUTEBOLÍSTICO...</item>
+<item key="psych_test_processing">PROCESSANDO...</item>
+<item key="psych_test_score">QI FUTEBOLÍSTICO:</item>
+<item key="psych_test_exit">VOLTAR PARA O FILME</item>
+<item key="psych_test_play_again">REPRODUZIR NOVAMENTE</item>
+<item key="psych_test_play_again_alt">REINICIAR</item>
+<!-- barber shop -->
+<item key="barber_shop_exit">VOLTAR PARA O FILME</item>
+<item key="barber_shop_get_your_style">FAZER UM ESTILO</item>
+<!-- better world -->
+<item key="better_world_copy">
+COMO UMA GARRAFA DE PLÁSTICO SE TORNA O UNIFORME DE FUTEBOL MAIS AVANÇADO DO MUNDO?
+</item>
+<item key="better_world_cta">SAIBA MAIS</item>
+<item key="better_world_exit">VOLTAR PARA O FILME</item>
+<!-- the chance -->
+<item key="the_chance_cta">SAIBA MAIS</item>
+<item key="the_chance_exit">VOLTAR PARA O FILME</item>
+<!-- -->
+<!-- fuel -->
+<item key="fuel_copy_1">A VIDA É<br/>UM ESPORTE.</item>
+<item key="fuel_copy_2">TUDO<br/>CONTA.</item>
+<item key="fuel_copy_small">
+O NIKE+ FUELBAND<br/>MONITORA SUAS ATIVIDADES<br/>PARA INSPIRAR VOCÊ A SER<br/>AINDA MAIS ATIVO.
+</item>
+<item key="fuel_cta">SAIBA MAIS</item>
+<item key="fuel_exit">VOLTAR PARA O FILME</item>
+<!-- Sega -->
+<item key="sega_intro">
+CHEGUE O MAIS LONGE QUE PUDER, O MAIS RÁPIDO QUE PUDER – Mercurial Vapor VIII
+</item>
+<item key="sega_start">PRESSIONE A BARRA DE\n ESPAÇO PARA COMEÇAR</item>
+<item key="sega_tutorial0">PRESSIONE A BARRA DE ESPAÇO PARA PULAR</item>
+<item key="sega_tutorial1">
+PRESSIONE A BARRA DE ESPAÇO NO ALTO\n PARA DAR UM SALTO DUPLO
+</item>
+<item key="sega_tutorial2">PULE NO ADVERSÁRIO PARA DERRUBÁ-LO</item>
+<item key="sega_tutorial3">CHUTE A BOLA PARA GANHAR 10 ANÉIS DE BÔNUS</item>
+<item key="sega_tutorial4">
+NÃO BATA NO ADVERSÁRIO OU CAIA\n NOS ESPINHOS PARA NÃO PERDER OS ANÉIS
+</item>
+<item key="sega_tutorial5">
+O JOGO ACABA SE VOCÊ LEVAR DANO\n SEM NENHUM ANEL OU CAIR NO BURACO
+</item>
+<item key="sega_tutorial6">
+CORRA O QUANTO PUDER E DESAFIE OS\n AMIGOS PARA VER QUEM ATINGE A MAIOR PONTUAÇÃO
+</item>
+<item key="sega_gameover">FIM DE JOGO</item>
+<item key="sega_score">PLACAR</item>
+<item key="sega_time">TEMPO</item>
+<item key="sega_rings">ANÉIS</item>
+<item key="sega_opposition">ADVERSÁRIOS</item>
+<item key="sega_retry">REPRODUZIR NOVAMENTE</item>
+<item key="sega_exit_result">VOLTAR PARA O FILME</item>
+<!-- end -->
+<item key="end_some_start">VOCÊ ENCONTROU </item>
+<item key="end_some_end_single">
+DE 9 TÚNEIS<br/>PROVE A SUA FOME DE BOLA E <br/>CONTINUE PROCURANDO.
+</item>
+<item key="end_some_end_plural">
+DE 9 TÚNEIS<br/>PROVE A SUA FOME DE BOLA E <br/>CONTINUE PROCURANDO.
+</item>
+<item key="end_all">
+PARABÉNS<br/>VOCÊ ENCONTROU TODOS OS TÚNEIS<br/>AGORA MOSTRE ESSA FOME DE BOLA EM CAMPO
+</item>
+<item key="end_share_cta">COMPARTILHAR</item>
+<item key="end_share_fb">FACEBOOK</item>
+<item key="end_share_twitter">TWITTER</item>
+<item key="end_play_again">REPRODUZIR NOVAMENTE</item>
+<item key="end_copy_link">COPIAR LINK</item>
+<item key="end_link_copied">LINK COPIADO</item>
+<!-- Loader -->
+<item key="loader_1">A PRÓXIMA ONDA ESTÁ A CAMINHO</item>
+<item key="loader_2">NEYMAR, M'VILA, GÖTZE</item>
+<item key="loader_3">E MUITOS OUTROS</item>
+<item key="loader_4">PRONTO PARA A CHANCE?</item>
+<item key="loader_5">VEJA DO QUE VOCÊ PRECISA PARA CHEGAR LÁ.</item>
+<item key="loader_6">ACHE OS TÚNEIS ESCONDIDOS NO FILME</item>
+<item key="loader_7">FAÇA UM TOUR PELA ACADEMIA BARÇA COM PEP GUARDIOLA</item>
+<item key="loader_8">FAÇA O TREINO DO CRISTIANO RONALDO</item>
+<item key="loader_9">VISUAL NOVO NA BARBEARIA NIKE</item>
+<item key="loader_10">TESTE SEU QI FUTEBOLÍSTICO</item>
+<item key="loader_11">ESCOLHA SEU ARSENAL NO VESTIÁRIO</item>
+<item key="loader_12">
+VELOCIDADE SUPERSÔNICA NAS CHUTEIRAS MERCURIAL VAPOR
+</item>
+<item key="loader_13">ESTÁ NA HORA DE MOSTRAR SUA FOME DE BOLA</item>
+<!-- Language selector -->
+<item key="localeSelectorHeader">MUDAR O IDIOMA REINICIA TODA A EXPERIÊNCIA</item>
+</xml>
