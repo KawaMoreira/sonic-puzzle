@@ -1,0 +1,150 @@
+competitonEOF=1
+
+&startdate=23/10/2008&
+&pageTitle=CONCORSO&
+
+
+&compTitle=Vinci fantastici premi!!&
+&compText=Hai seguito Pucca oggi in TV? Seleziona il personaggio che hai visto alla fine dell'episodio di Pucca. Se e' quello giusto avrai l'opportunita' di vincere fantastici premi!&
+&compWatch=Guarda Pucca domani alle 13.00&
+
+
+/////////////////////////////////////////////////
+
+&questionTitle=Guarda e Vinci&	
+
+&questionText=Quale di questi personaggi hai visto nell'episodio di oggi di Pucca?&
+&answerA=Risposta A&
+&answerB=Risposta B& 
+&answerC=Risposta C&
+
+/////////////////////////////////////////////////
+
+
+&wellDone=WELL DONE!&
+&unlucky=Unlucky.
+&youScored=YOU SCORED
+&startBut=START&
+&tryAgain=Try Again?&
+
+
+/////////////////////////////////////////////////
+
+
+&termsTitle=terms / conditions&
+
+&termsText=Guarda e Vinci
+Regolamento
+Regolamento del concorso a premi promosso dalla Società Jetix Europe Srl con sede in Roma, via Salaria, 222 (di seguito denominata “la Società promotrice”)
+e denominato "GUARDA E VINCI PUCCA".
+
+AREA: Intero territorio nazionale, Città del Vaticano e Repubblica di San Marino.
+
+PERIODO: Dal 25.10.2008 al 30.11.2008, per un totale di 37 giorni di svolgimento.
+
+DESTINATARI:
+Telespettatori dei canali televisivi JETIX e JETIX+1 che non abbiano più di 16 anni.
+
+PRODOTTO PROMOZIONATO:
+Serie TV “Pucca” in onda sui canali televisivi JETIX e JETIX +1.
+
+MECCANICA:
+Dal 25.10.2008 al 30.11.2008, i telespettatori dei suddetti canali televisivi avranno la possibilità di partecipare al presente concorso fornendo la risposta sul sito internet www.jetix.it.
+Ogni giorno durante la programmazione che va dalle 13:00 alle 14:30 di JETIX e dalle 14:00 alle 15:30 di JETIX +1, verrà trasmesso un bumper con l’immagine di un personaggio della serie Pucca.
+
+Il telespettatore, per partecipare al concorso, dovrà guardare i canali JETIX e JETIX +1, individuare il personaggio della serie Pucca che apparirà ogni giorno durante la fascia oraria indicata e collegarsi al sito www.jetix.it. 
+Dall’home page del sito di JETIX, cliccando sul banner dedicato, si potrà accedere al mini-sito del concorso dove il telespettatore potrà riconoscere e selezionare tra 3 possibili personaggi,, quello individuato in TV, in quel determinato giorno. 
+
+Alla fine del periodo di partecipazione al concorso, saranno estratti per ciascuna giornata 2 vincitori dei premi giornalieri tra tutti quelli che avranno individuato correttamente il personaggio della serie Pucca  e si saranno registrati, più 2 riserve al giorno per quei casi in cui, ad una verifica dei dati forniti, si dovesse riscontrare una ripetizione dei nominativi estratti il giorno stesso o nei giorni precedenti. 
+La registrazione è successiva all’inserimento di un qualsiasi personaggio indipendentemente dalla correttezza o meno della risposta e permetterà al sistema di riconoscere l’utente dall’indirizzo di posta elettronica fornito.
+
+Sempre alla fine del periodo di partecipazione al concorso, sarà estratto per ciascuna settimana, un vincitore del premio settimanale tra tutti quelli che avranno individuato correttamente il personaggio della serie Pucca almeno una volta durante la settimana e si saranno registrati. Anche in questo caso verrà estratta una riserva a settimana per quei casi in cui, ad una verifica dei dati forniti, si dovesse riscontrare una ripetizione dei nominativi estratti per gli altri premi settimanali.
+
+La partecipazione al concorso è libera (ma non sono ammesse registrazioni multiple da parte di una stessa persona attraverso la creazione di identità di comodo riscontrabili nei dati di registrazione).
+
+Si precisa che:
+•	il servizio del concorso e l'accesso al relativo sito saranno attivi a partire dalle ore 13:00 di sabato 25.11.2008. Sarà possibile inserire il personaggio della serie Pucca relativo ad una giornata dalle ore 13:00 alle 24:00 del giorno stesso di concorso (il sito sarà quindi attivo fino alle ore 24:00 di domenica 30 Novembre 2008);
+•	qualora fosse necessario aggiornare software e hardware sulle macchine che gestiscono l'iniziativa, si potrebbe creare un disservizio. Nel tempo di disservizio sarà comunque visibile una pagina che avviserà del momentaneo disservizio e inviterà l'utente a collegarsi in seguito;
+•	ogni utente potrà partecipare al concorso una sola volta al giorno;
+•	solo con la registrazione dei dati si partecipa al concorso;
+•	l’indirizzo di posta elettronica fornito durante la registrazione verrà utilizzato per comunicare la vincita;
+•	verranno messi in palio:
+-	n° 1 premio giornaliero: Borsa Seven + Portafogli Seven. Per un ammontare complessivo di 37 premi.
+-	n° 1 premio giornaliero: Maglia Marbel + Cappello Tirabasso Serafino. Per un ammontare complessivo di 37 premi.
+-	n° 1 premio settimanale: Mini Frigo ITT. Per un ammontare complessivo di 5 premi.
+•	Il premio vinto non verrà assegnato qualora i dati rilasciati in fase di registrazione dal partecipante/vincitore dovessero risultare non veritieri; a tale riguardo la Società promotrice si riserva la facoltà di richiedere ai vincitori copia del documento di identità per verificare la veridicità dei dati inseriti;
+•	Non è prevista estrazione aggiuntiva per eventuali premi residui o non assegnati per qualsivoglia motivo.
+
+Il sito www.jetix.it è di proprietà della Società promotrice.
+Non è previsto alcun costo aggiuntivo relativamente al collegamento ad Internet se non quello relativo al costo di connessione.
+Il regolamento completo del concorso sarà pubblicato sul sito www.jetix.it e integralmente scaricabile. La Società promotrice non risponderà di eventuali premi assegnati erroneamente.
+
+L’estrazione di tutti i vincitori, sia giornalieri che settimanali, avverrà alla fine del periodo di partecipazione alla presenza di un funzionario camerale, presso la sede della società promotrice Jetix Europe S.r.l. via Salaria 222, 00198 Roma.
+
+PREMI:
+ - n. 37 (complessivi per 5 settimane) Borsa Seven + Portafogli Seven. (colori assortiti) del valore commerciale unitario di  € 30,00 (IVA inclusa), per un valore complessivo di € 1.110,00 (IVA inclusa)
+ - n. 37 (complessivi per 5 settimane) Maglia Marbel + Cappello Tirabasso Serafino (colori assortiti) del valore commerciale unitario di € 36,00 (IVA inclusa), per un valore complessivo di € 1.332,00 (IVA inclusa);
+ - n. 5 (complessivi per 5 settimane) Mini Frigo ITT per un valore commerciale unitario di € 59,00 IVA inclusa, per un valore complessivo di € 295,00 (IVA inclusa).
+
+MONTEPREMI:
+€ 2.737,00 (IVA inclusa).
+
+RINUNCIA DI RIVALSA:
+La società promotrice dichiara di rinunciare alla facoltà di rivalsa della ritenuta alla fonte di cui all’ex art 30 D.P.R. 600 del 29/09/73 a favore dei vincitori.
+
+ADEMPIMENTI E GARANZIE:
+•	La Società promotrice non si assume alcuna responsabilità per problemi di accesso, inadempimento, disfunzione o difficoltà riguardante gli strumenti tecnici, che possa impedire ad un concorrente di accedere al sito.
+•	I premi verranno spediti entro 180 giorni dalla data di vincita di ciascun vincitore e le spese di spedizione saranno a carico della società promotrice.
+•	I premi non assegnati saranno devoluti in beneficenza ai sensi della legge alla ONLUS
+Associazione Peter Pan – Via di San Francesco di Sales 16, 00165 Roma.
+•	I dati dei concorrenti serviranno per la partecipazione al concorso e saranno registrati elettronicamente. I dati non saranno utilizzati né elaborati se non ai fini del concorso e all’assegnazione dei premi. Responsabile del trattamento è Jetix Europe S.r.l. (la Società promotrice). In ogni momento e gratuitamente, ai sensi del Decreto Legislativo 196/03, i concorrenti potranno consultare o far modificare i propri dati od opporsi al loro utilizzo scrivendo a Jetix Europe Srl, via Salaria, 222 - 00198 Roma.
+
+PUBBLICITA':
+Il presente concorso sarà pubblicizzato attraverso TV, Internet, stampa e il messaggio pubblicitario sarà conforme al presente regolamento.&
+
+///////////////////////////////////////////////////////
+&/////////////////////////////////////&
+&// Get the compid from the cma!!! //&
+&// http://it.jetixeurope.net/jetix/cma/magazine/competition/competitionlist.cma //&
+&
+&compid=3165&
+&
+&/////////////////////////////////////&
+
+&compTextDetails=inserisci i tuoi dati:&
+&compStringBack=chiudi&
+&compStringAnswer=risposta&
+&compStringPrizeChoice=premio&
+&compStringName=nome&
+&compStringEmail=email&
+&compStringPhone=telefono&
+&compStringAddress1=indirizzo&
+&compStringAddress2=indirizzo&
+&compStringCity=citta'&
+&compStringPostcode=CAP&
+&compStringCountry=paese&
+&compStringAge=eta'&
+&compStringOver16=piu' di 16&
+&compStringGender=genere&
+&compStringBoy=maschio&
+&compStringGirl=femmina&
+&compStringSubmit=invia&
+&compStringRetry=RIPROVA&
+
+&compTextAlert=Riempi tutti i campi necessari. grazie&
+&compTextSending=invio dati. attendere...&
+&compTextError=C'e' stato un errore. prova ancora&
+&compStringRetry=Riprova&
+&compTextDone=Dati registrati con successo. In bocca al lupo!&
+
+&compError1=compid non settato&
+&compError2=questo concorso non e' piu' attivo&
+&compError3=concorso non valido&
+&compError4=Errore&
+
+&matesendBut=INVIA&
+&closeBut=CHIUDI&
+&compServerURL=/jetix/cda/magazine/competition/competitionprocess.xml&
+
+
+&competitionEOF=1&

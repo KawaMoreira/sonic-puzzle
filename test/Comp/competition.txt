@@ -1,0 +1,1 @@
+competitonEOF=1
